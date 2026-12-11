@@ -3,7 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jogo da Memória — UtiliWeb</title>
+<title>Jogo da Memória Online Grátis | UtiliWeb</title>
+<meta name="description" content="Jogo da memória online e grátis para treinar a atenção: vire as cartas, encontre os pares de emojis e tente fechar o tabuleiro no menor tempo.">
+<link rel="canonical" href="https://utiliweb.vercel.app/jogos/jogo-da-memoria/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Jogo da Memória Online Grátis | UtiliWeb">
+<meta property="og:description" content="Jogo da memória online e grátis para treinar a atenção: vire as cartas, encontre os pares de emojis e tente fechar o tabuleiro no menor tempo.">
+<meta property="og:url" content="https://utiliweb.vercel.app/jogos/jogo-da-memoria/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Jogo da Memória Online Grátis | UtiliWeb">
+<meta name="twitter:description" content="Jogo da memória online e grátis para treinar a atenção: vire as cartas, encontre os pares de emojis e tente fechar o tabuleiro no menor tempo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -348,6 +359,17 @@ h1 em {
   .card.shake, .card.pop { animation: none; }
 }
 </style>
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo do conteúdo */
+
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 <body>
 
@@ -357,7 +379,7 @@ h1 em {
 
 <header>
   <div class="tag">Treino mental</div>
-  <h1>Jogo da <em>Memória</em></h1>
+  <h1>Jogo da <em>Memória</em> Online</h1>
 </header>
 
 <!-- Difficulty -->
@@ -417,6 +439,23 @@ h1 em {
   </div>
 </div>
 
+<section class="uw-seo" aria-label="Sobre este jogo">
+<h2>Como funciona o jogo da memória</h2>
+<p>As cartas ficam viradas para baixo e cada emoji aparece exatamente duas vezes no tabuleiro. O desafio é lembrar onde você viu cada figura para formar todos os pares com o menor número de jogadas — e no menor tempo.</p>
+<h3>Como jogar</h3>
+<ol>
+<li>Escolha a dificuldade: <strong>fácil</strong> (tabuleiro 4×4, 8 pares), <strong>médio</strong> (5×4, 10 pares) ou <strong>difícil</strong> (6×5, 15 pares).</li>
+<li>Clique em duas cartas para virá-las. Se forem iguais, o par fica aberto; se forem diferentes, elas voltam a fechar — guarde as posições na memória.</li>
+<li>Acompanhe as jogadas, os pares encontrados e o cronômetro na parte de cima.</li>
+<li>Travou? O botão <strong>Revelar</strong> mostra todas as cartas por um instante. Para recomeçar, use <strong>Novo jogo</strong>.</li>
+</ol>
+<h3>Para que serve</h3>
+<p>É um treino leve de atenção e memória visual, bom para uma pausa rápida, para crianças praticarem concentração e para desafiar alguém da família a bater o seu recorde de tempo.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>Qual dificuldade devo escolher?</strong> Comece pelo fácil para pegar o jeito; quando fechar o tabuleiro sem esforço, suba para o médio e depois para o difícil, que tem quase o dobro de pares.</p>
+<p><strong>O recorde fica salvo?</strong> Sim, o seu melhor tempo de cada nível fica guardado neste navegador, para você tentar superá-lo nas próximas partidas.</p>
+<p><strong>Dá para jogar no celular?</strong> Dá. As cartas respondem ao toque e o tabuleiro se ajusta à tela.</p>
+</section>
 <script>
 const SETS = {
   easy:   { cols: 4, emojis: ["🍎","🍌","🍇","🍒","🍉","🍍","🥝","🍓"] },

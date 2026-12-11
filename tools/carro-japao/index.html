@@ -3,7 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Carro no Japão | UtiliWeb</title>
+<title>Calculadora de Imposto e Shaken de Carro no Japão | UtiliWeb</title>
+<meta name="description" content="Calculadora de carro no Japão online e grátis: estime o imposto anual do veículo (自動車税) por tipo e cilindrada e verifique o prazo do próximo shaken (車検).">
+<link rel="canonical" href="https://utiliweb.vercel.app/tools/carro-japao/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Calculadora de Imposto e Shaken de Carro no Japão | UtiliWeb">
+<meta property="og:description" content="Calculadora de carro no Japão online e grátis: estime o imposto anual do veículo (自動車税) por tipo e cilindrada e verifique o prazo do próximo shaken (車検).">
+<meta property="og:url" content="https://utiliweb.vercel.app/tools/carro-japao/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Calculadora de Imposto e Shaken de Carro no Japão | UtiliWeb">
+<meta name="twitter:description" content="Calculadora de carro no Japão online e grátis: estime o imposto anual do veículo (自動車税) por tipo e cilindrada e verifique o prazo do próximo shaken (車検).">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -216,6 +227,17 @@ h2{font-size:16px;font-weight:600;color:var(--s8);letter-spacing:-.01em;}
   .rc-main{font-size:26px;}
 }
 </style>
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo da ferramenta */
+body{flex-direction:column;align-items:center}
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 <body>
 <div class="wrapper">
@@ -228,7 +250,7 @@ h2{font-size:16px;font-weight:600;color:var(--s8);letter-spacing:-.01em;}
   </a>
 
   <div class="wordmark"><div class="wordmark-line"></div>Ferramenta</div>
-  <h1>Carro no Japão</h1>
+  <h1>Imposto e Shaken de Carro no Japão</h1>
   <p class="subtitle">Calcule impostos e verifique o prazo do próximo shaken</p>
 
   <div class="kanji-box">
@@ -318,6 +340,24 @@ h2{font-size:16px;font-weight:600;color:var(--s8);letter-spacing:-.01em;}
 </div>
 
 </div>
+<section class="uw-seo" aria-label="Sobre esta ferramenta">
+<h2>Como funciona a calculadora de carro no Japão</h2>
+<p>Ter carro no Japão envolve dois compromissos que pegam muita gente de surpresa: o <strong>imposto anual do veículo (自動車税, jidōsha-zei)</strong>, cobrado todo ano conforme o tipo e a cilindrada, e o <strong>shaken (車検)</strong>, a inspeção veicular obrigatória que precisa estar em dia para o carro circular. Esta ferramenta estima o imposto e calcula quando vence o próximo shaken.</p>
+<h3>Como usar</h3>
+<ol>
+<li>Escolha o <strong>tipo do veículo</strong>: carro comum (普通自動車) ou kei jidōsha (軽自動車), o compacto de placa amarela.</li>
+<li>Informe a <strong>cilindrada</strong>, quando foi o primeiro registro e a idade do veículo — carros com 13 anos ou mais pagam imposto maior.</li>
+<li>Digite a <strong>data do último shaken</strong> para ver a data do próximo e quantos dias faltam.</li>
+<li>Confira o resultado e copie o resumo se quiser guardar.</li>
+</ol>
+<h3>Para que serve</h3>
+<p>Serve para brasileiros no Japão se planejarem: saber quanto reservar para o imposto anual, comparar o custo de manter um kei e um carro comum antes de comprar e não deixar o shaken vencer — rodar com a inspeção vencida gera multa e problemas com o seguro. A ferramenta considera o ciclo de dois anos do shaken a partir da data informada.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>Por que o kei jidōsha paga menos imposto?</strong> Os carros kei têm cilindrada limitada a 660 cc e recebem tratamento tributário mais leve, por isso são tão comuns para o dia a dia.</p>
+<p><strong>O valor calculado é tudo que pago pelo carro no ano?</strong> Não. Além do imposto anual, há seguro obrigatório e opcional, o custo do shaken quando vence, estacionamento, combustível e manutenção.</p>
+<p><strong>Carro antigo paga mais imposto?</strong> Sim: veículos com 13 anos ou mais têm acréscimo no imposto anual, o que a calculadora já considera na opção de idade.</p>
+<p>Os valores são estimativas; confirme o boleto oficial da província ou do município e as datas no documento do veículo.</p>
+</section>
 <script>
 const ANO = new Date().getFullYear();
 

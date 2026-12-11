@@ -1,13 +1,21 @@
-```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Lista de Compras Visual | UtiliWeb</title>
-
-<meta name="description" content="Monte sua lista de compras tocando nas categorias. Rápido, simples e ideal para celular.">
+<title>Lista de Compras Online Grátis por Categorias | UtiliWeb</title>
+<meta name="description" content="Monte sua lista de compras online grátis tocando nas categorias de mercado, marque os itens comprados e compartilhe a lista pronta pelo celular.">
+<link rel="canonical" href="https://utiliweb.vercel.app/tools/lista-de-compras/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Lista de Compras Online Grátis por Categorias | UtiliWeb">
+<meta property="og:description" content="Monte sua lista de compras online grátis tocando nas categorias de mercado, marque os itens comprados e compartilhe a lista pronta pelo celular.">
+<meta property="og:url" content="https://utiliweb.vercel.app/tools/lista-de-compras/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Lista de Compras Online Grátis por Categorias | UtiliWeb">
+<meta name="twitter:description" content="Monte sua lista de compras online grátis tocando nas categorias de mercado, marque os itens comprados e compartilhe a lista pronta pelo celular.">
 
 <style>
 :root{
@@ -186,11 +194,22 @@ button{
     font-weight:bold;
 }
 </style>
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo da ferramenta */
+body{flex-direction:column;align-items:center}
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 <body>
 
 <header>
-    <h1>🛒 Lista de Compras</h1>
+    <h1>🛒 Lista de Compras Online</h1>
     <p>Toque na categoria e escolha os produtos</p>
 </header>
 
@@ -271,6 +290,23 @@ button{
     </div>
 </div>
 
+<section class="uw-seo" aria-label="Sobre esta ferramenta">
+<h2>Lista de compras rápida, direto do celular</h2>
+<p>Esquecer um item no mercado quase sempre significa uma segunda viagem. Esta lista de compras foi feita para montar em segundos: em vez de digitar tudo, você toca nas categorias — carnes, laticínios, frutas, verduras, mercearia, limpeza e higiene — e escolhe os produtos.</p>
+<h3>Como usar</h3>
+<ol>
+<li>Toque em uma <strong>categoria</strong> e escolha os produtos que precisa comprar.</li>
+<li>Confira os itens em <strong>Minha Lista</strong>, com a contagem total.</li>
+<li>No mercado, marque cada item como <strong>comprado</strong> conforme coloca no carrinho.</li>
+<li>Use <strong>Compartilhar</strong> para enviar a lista a outra pessoa, ou <strong>Limpar Lista</strong> para começar do zero na próxima compra.</li>
+</ol>
+<h3>Para que serve</h3>
+<p>Serve para a compra da semana, para dividir a tarefa com quem vai ao mercado e para não voltar para casa sem o essencial. A lista fica salva no navegador do aparelho, então você pode fechar a página e continuar depois.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>Preciso criar conta?</strong> Não. É abrir, montar a lista e usar, sem cadastro.</p>
+<p><strong>A lista fica salva se eu fechar a página?</strong> Sim, ela é guardada no próprio navegador do seu aparelho. Se limpar os dados do navegador, a lista some junto.</p>
+<p><strong>Como envio a lista para outra pessoa?</strong> Toque em Compartilhar: a lista sai em texto, com os itens marcados e por comprar, pronta para colar em qualquer aplicativo de mensagem.</p>
+</section>
 <script>
 
 const categorias = {
@@ -513,4 +549,3 @@ renderizar();
 
 </body>
 </html>
-```

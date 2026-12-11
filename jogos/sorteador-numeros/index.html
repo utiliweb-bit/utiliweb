@@ -3,8 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Sorteador de Números | UtiliWeb</title>
-  <meta name="description" content="Gere números aleatórios com precisão. Múltiplos sorteios, sem repetição, histórico completo.">
+  <title>Sorteador de Números Online Grátis | UtiliWeb</title>
+<meta name="description" content="Sorteador de números online e grátis: escolha o intervalo e a quantidade, sorteie com ou sem repetição e veja o histórico dos últimos sorteios.">
+<link rel="canonical" href="https://utiliweb.vercel.app/jogos/sorteador-numeros/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Sorteador de Números Online Grátis | UtiliWeb">
+<meta property="og:description" content="Sorteador de números online e grátis: escolha o intervalo e a quantidade, sorteie com ou sem repetição e veja o histórico dos últimos sorteios.">
+<meta property="og:url" content="https://utiliweb.vercel.app/jogos/sorteador-numeros/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Sorteador de Números Online Grátis | UtiliWeb">
+<meta name="twitter:description" content="Sorteador de números online e grátis: escolha o intervalo e a quantidade, sorteie com ou sem repetição e veja o histórico dos últimos sorteios.">
   <meta name="robots" content="index, follow">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
@@ -569,6 +579,17 @@
       .stats-row { grid-template-columns: 1fr 1fr 1fr; }
     }
   </style>
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo do conteúdo */
+.uw-h1{width:100%;max-width:900px;font-size:26px;line-height:1.25;margin:0 0 20px;color:#e8e8f0}
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 <body>
 
@@ -579,6 +600,8 @@
     <div class="topbar-name">UtiliWeb <span>/ Sorteador</span></div>
   </a>
 </div>
+
+<h1 class="uw-h1">Sorteador de Números Online</h1>
 
 <!-- LAYOUT PRINCIPAL -->
 <div class="wrapper">
@@ -683,6 +706,23 @@
 
 </div><!-- /wrapper -->
 
+<section class="uw-seo" aria-label="Sobre esta ferramenta">
+<h2>Como funciona o sorteador de números</h2>
+<p>Este sorteador gera números aleatórios dentro do intervalo que você definir — por exemplo, de 1 a 100 para uma rifa ou de 1 a 60 para conferir uma aposta. Você escolhe quantos números quer de uma vez e se eles podem se repetir ou não.</p>
+<h3>Como usar</h3>
+<ol>
+<li>Informe o <strong>intervalo</strong>: o menor e o maior número possíveis.</li>
+<li>Escolha a <strong>quantidade</strong> de números a sortear de uma vez.</li>
+<li>Ative <strong>sem repetição</strong> se cada número só puder aparecer uma vez, como num sorteio de brindes.</li>
+<li>Clique em <strong>Sortear</strong> e confira o resultado e o histórico dos últimos sorteios.</li>
+</ol>
+<h3>Para que serve</h3>
+<p>Serve para rifas, sorteios de brindes, escolha de ordem de apresentação, brincadeiras em sala de aula e qualquer situação em que um número ao acaso resolve a dúvida sem discussão. É uma ferramenta de sorteio para uso comum: não distribui prêmios nem garante resultado em apostas.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>Os números são realmente aleatórios?</strong> Sim, são gerados pelo navegador no momento do clique, sem padrão previsível para quem está sorteando.</p>
+<p><strong>Posso sortear vários números de uma vez?</strong> Pode. Defina a quantidade e, com a opção sem repetição ligada, todos virão diferentes entre si.</p>
+<p><strong>O histórico fica salvo?</strong> Os últimos sorteios ficam guardados neste navegador, então você pode fechar a página e conferir depois.</p>
+</section>
 <script>
   const minimoEl    = document.getElementById('minimo');
   const maximoEl    = document.getElementById('maximo');

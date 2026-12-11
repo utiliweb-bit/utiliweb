@@ -3,8 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="description" content="Calculadora Premium de Ganho Anual — Interface sofisticada para gerenciar seus rendimentos.">
-    <title>Calculadora Premium | Ganho Anual</title>
+<title>Calculadora de Ganho Anual Online Grátis | UtiliWeb</title>
+<meta name="description" content="Calculadora de ganho anual online e grátis: some os rendimentos mês a mês em real, iene, dólar ou euro e veja total, média mensal e exporte em CSV.">
+<link rel="canonical" href="https://utiliweb.vercel.app/tools/calculadora-ganho-anual/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Calculadora de Ganho Anual Online Grátis | UtiliWeb">
+<meta property="og:description" content="Calculadora de ganho anual online e grátis: some os rendimentos mês a mês em real, iene, dólar ou euro e veja total, média mensal e exporte em CSV.">
+<meta property="og:url" content="https://utiliweb.vercel.app/tools/calculadora-ganho-anual/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Calculadora de Ganho Anual Online Grátis | UtiliWeb">
+<meta name="twitter:description" content="Calculadora de ganho anual online e grátis: some os rendimentos mês a mês em real, iene, dólar ou euro e veja total, média mensal e exporte em CSV.">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -358,6 +368,17 @@
             display: none;
         }
     </style>
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo da ferramenta */
+body{flex-direction:column;align-items:center}
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 <body>
 
@@ -367,7 +388,7 @@
     <!-- INPUTS -->
     <div class="panel">
         <div class="header">
-            <h1>💰 Ganho Anual</h1>
+            <h1>💰 Calculadora de Ganho Anual</h1>
             <p>Gestão Premium de Rendimentos</p>
         </div>
 
@@ -432,6 +453,24 @@
     </div>
 </div>
 
+<section class="uw-seo" aria-label="Sobre esta ferramenta">
+<h2>Como funciona a calculadora de ganho anual</h2>
+<p>Quem recebe por mês, por hora ou por trabalho avulso nem sempre sabe quanto ganhou no ano inteiro. Esta calculadora de ganho anual soma os rendimentos de cada mês e mostra o total do ano, a média mensal e os meses de maior e menor ganho, com um gráfico da distribuição ao longo dos meses.</p>
+<h3>Como usar</h3>
+<ol>
+<li>Escolha o <strong>ano</strong> e a <strong>moeda</strong> (real, iene, dólar ou euro).</li>
+<li>Digite quanto você ganhou em cada mês. Meses sem ganho podem ficar em branco.</li>
+<li>Clique em calcular para ver o total anual, a média dos meses preenchidos e o pico e o mínimo do período.</li>
+<li>Se quiser guardar, copie o resumo ou exporte os valores em CSV para abrir em uma planilha.</li>
+</ol>
+<h3>Para que serve</h3>
+<p>Serve para enxergar a renda real do ano: conferir se o ganho anual bate com o comprovante da empresa (como o <em>gensen choshu hyo</em> de quem trabalha no Japão), planejar quanto guardar, comparar um ano com o outro e perceber quais meses costumam render mais — por exemplo, os meses de bônus ou de mais horas extras.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>Devo lançar o valor bruto ou o líquido?</strong> O que você quer acompanhar. Para comparar com documentos oficiais, use o bruto; para planejar o orçamento, o líquido que cai na conta costuma ser mais útil. Só não misture os dois no mesmo ano.</p>
+<p><strong>Posso calcular em ienes e em reais?</strong> Sim, escolha a moeda antes de preencher. A ferramenta soma na moeda escolhida, sem converter entre elas.</p>
+<p><strong>Os valores ficam salvos?</strong> Use o botão de exportar CSV ou copiar o resumo para guardar o resultado fora da página.</p>
+<p>O total é a soma dos valores informados e serve como estimativa de planejamento; não substitui documentos oficiais nem orientação contábil.</p>
+</section>
 <script>
     const MONTHS = [
         { n: 'Janeiro', s: 'Jan', jp: '1月' }, { n: 'Fevereiro', s: 'Fev', jp: '2月' },

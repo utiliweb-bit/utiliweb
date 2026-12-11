@@ -3,11 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
-  <meta name="description" content="Previsão do tempo em tempo real com interface moderna e responsiva."/>
-  <meta name="theme-color" content="#0a0f1f"/>
-  <title>Previsão do Tempo</title>
-  
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+<title>Previsão do Tempo por Cidade Online Grátis | UtiliWeb</title>
+<meta name="description" content="Veja a previsão do tempo online e grátis: temperatura atual, umidade, vento, próximas 48 horas e próximos dias buscando por cidade ou código postal.">
+<link rel="canonical" href="https://utiliweb.vercel.app/tools/weather/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Previsão do Tempo por Cidade Online Grátis | UtiliWeb">
+<meta property="og:description" content="Veja a previsão do tempo online e grátis: temperatura atual, umidade, vento, próximas 48 horas e próximos dias buscando por cidade ou código postal.">
+<meta property="og:url" content="https://utiliweb.vercel.app/tools/weather/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Previsão do Tempo por Cidade Online Grátis | UtiliWeb">
+<meta name="twitter:description" content="Veja a previsão do tempo online e grátis: temperatura atual, umidade, vento, próximas 48 horas e próximos dias buscando por cidade ou código postal.">
+<meta name="theme-color" content="#0a0f1f"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   
@@ -15,6 +24,16 @@
   
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo da ferramenta */
+.uw-seo{width:100%;max-width:100%;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;box-sizing:border-box}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 <body>
 
@@ -22,6 +41,8 @@
 <canvas id="fx"></canvas>
 
 <div class="app">
+
+  <h1 style="font-size:22px;font-weight:800;letter-spacing:-0.3px;margin:0 0 14px;color:#f8fafc">Previsão do Tempo</h1>
 
   <div class="search-bar" role="search">
     <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -96,6 +117,23 @@
   <div class="section-label">Próximos dias</div>
   <div class="scroll-row" id="forecast" role="region" aria-label="Previsão diária"></div>
 
+
+<section class="uw-seo" aria-label="Sobre esta ferramenta">
+<h2>Previsão do tempo para hoje, as próximas 48 horas e os próximos dias</h2>
+<p>Esta página mostra as condições do tempo do lugar que você escolher: temperatura atual, umidade e vento, seguidos da previsão hora a hora para as próximas 48 horas e do resumo dos próximos dias. É a consulta rápida para decidir a roupa, o guarda-chuva e os planos do fim de semana.</p>
+<h3>Como usar</h3>
+<ol>
+<li>Digite o nome da <strong>cidade</strong> na busca e confirme. Também dá para buscar por <strong>CEP japonês</strong> ou por código postal com país, como no exemplo da própria caixa de busca.</li>
+<li>Veja a <strong>temperatura atual</strong>, a descrição do tempo, a <strong>umidade</strong> e o <strong>vento em km/h</strong>.</li>
+<li>Role a fileira das <strong>próximas 48 horas</strong> para planejar o dia e a dos <strong>próximos dias</strong> para a semana.</li>
+</ol>
+<h3>Para que serve</h3>
+<p>Serve tanto para o dia a dia — saber se vai chover na volta para casa — quanto para quem vive entre Japão e Brasil e quer conferir o tempo da cidade da família antes de ligar, ou o destino de uma viagem antes de fazer as malas.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>A previsão é exata?</strong> Nenhuma previsão do tempo é exata: ela indica a tendência mais provável e pode mudar ao longo do dia. Para decisões importantes, confira novamente mais perto do horário.</p>
+<p><strong>Posso buscar cidades de outros países?</strong> Pode: além do nome da cidade, a busca aceita código postal acompanhado do país, como mostra o exemplo na caixa de busca.</p>
+<p><strong>O que significam umidade e vento?</strong> A umidade indica quanto vapor de água há no ar — alta, ela aumenta a sensação de abafamento. O vento, em km/h, ajuda a prever sensação de frio e se vale prender bem o guarda-chuva.</p>
+</section>
 </div>
 
 <script src="app.js"></script>

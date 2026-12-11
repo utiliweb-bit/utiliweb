@@ -3,28 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Gerador de Senha Forte | UtiliWeb</title>
-<meta name="description" content="Gere senhas fortes e seguras localmente no seu navegador. Privacidade total e segurança criptográfica.">
+<title>Gerador de Senha Forte Online Grátis | UtiliWeb</title>
+<meta name="description" content="Gere senha forte grátis no navegador, com tamanho e tipos de caracteres à sua escolha. A geração é local, com a Web Crypto API, sem enviar a senha.">
+<link rel="canonical" href="https://utiliweb.vercel.app/tools/gerador-senha-forte/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Gerador de Senha Forte Online Grátis | UtiliWeb">
+<meta property="og:description" content="Gere senha forte grátis no navegador, com tamanho e tipos de caracteres à sua escolha. A geração é local, com a Web Crypto API, sem enviar a senha.">
+<meta property="og:url" content="https://utiliweb.vercel.app/tools/gerador-senha-forte/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Gerador de Senha Forte Online Grátis | UtiliWeb">
+<meta name="twitter:description" content="Gere senha forte grátis no navegador, com tamanho e tipos de caracteres à sua escolha. A geração é local, com a Web Crypto API, sem enviar a senha.">
 
 <!-- SEO adicional -->
 <meta name="robots" content="index, follow">
 <meta name="author" content="UtiliWeb">
-<link rel="canonical" href="https://utiliweb.vercel.app/gerador-senha-forte">
 
 <!-- Open Graph -->
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="UtiliWeb">
-<meta property="og:title" content="Gerador de Senha Forte | UtiliWeb">
-<meta property="og:description" content="Gere senhas fortes e seguras localmente no seu navegador. Privacidade total e segurança criptográfica.">
-<meta property="og:url" content="https://utiliweb.vercel.app/gerador-senha-forte">
-<meta property="og:image" content="https://utiliweb.vercel.app/og-gerador-senha-forte.jpg">
-<meta property="og:locale" content="pt_BR">
 
 <!-- Twitter Cards -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Gerador de Senha Forte | UtiliWeb">
-<meta name="twitter:description" content="Gere senhas fortes e seguras localmente no seu navegador. Privacidade total e segurança criptográfica.">
-<meta name="twitter:image" content="https://utiliweb.vercel.app/og-gerador-senha-forte.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -399,6 +397,17 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.15); }
   .password-display { font-size: 18px; }
 }
 </style>
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo da ferramenta */
+body{flex-direction:column;align-items:center}
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 
 <body>
@@ -418,7 +427,7 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.15); }
         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
         UtiliWeb
       </div>
-      <h1>Gerador de Senha</h1>
+      <h1>Gerador de Senha Forte</h1>
       <p class="subtitle">Gere senhas criptograficamente seguras localmente.</p>
     </div>
 
@@ -536,6 +545,23 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.15); }
   <div class="toast" id="toast"></div>
 </div>
 
+<section class="uw-seo" aria-label="Sobre esta ferramenta">
+<h2>Como criar uma senha forte de verdade</h2>
+<p>Senha forte é senha longa e imprevisível: nada de data de nascimento, nome do pet ou sequência de teclado. Este gerador monta a senha combinando letras minúsculas e maiúsculas, números e símbolos no tamanho que você escolher, e mostra a força estimada em bits de entropia.</p>
+<h3>Como usar</h3>
+<ol>
+<li>Escolha o <strong>tamanho da senha</strong> — 16 caracteres ou mais é um bom padrão para contas importantes.</li>
+<li>Marque os <strong>tipos de caracteres</strong> que o site aceita: minúsculas, maiúsculas, números e símbolos.</li>
+<li>Clique em <strong>Gerar Senha Forte</strong> e copie o resultado.</li>
+<li>Guarde a senha em um gerenciador de senhas confiável, em vez de anotar em papel ou repetir a mesma em vários sites.</li>
+</ol>
+<h3>Privacidade da geração</h3>
+<p>A senha é gerada localmente, no seu próprio navegador, usando a Web Crypto API — o recurso de aleatoriedade segura do navegador. Nenhuma senha gerada aqui é enviada para servidor algum.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>O que são os bits de entropia?</strong> É uma medida de imprevisibilidade: quanto maior o número, mais combinações um ataque teria de testar. Acima de 60 bits, a senha já é considerada forte para a maioria dos usos.</p>
+<p><strong>Posso usar a mesma senha em vários sites?</strong> Não é recomendável. Se um site vazar, todas as suas contas ficam expostas. Gere uma senha diferente para cada serviço.</p>
+<p><strong>Senha forte dispensa a verificação em duas etapas?</strong> Não. Ative a autenticação de dois fatores (2FA) sempre que o serviço oferecer: ela protege a conta mesmo se a senha vazar.</p>
+</section>
 <script>
 /* ─── CONFIG ────────────────────────────────────────────────────────────── */
 const CHARSETS = {

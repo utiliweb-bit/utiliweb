@@ -3,7 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Zangyō GOLD | Elite Salary Analytics</title>
+<title>Calculadora de Zangyō: Horas Extras no Japão | UtiliWeb</title>
+<meta name="description" content="Calculadora de zangyō online e grátis: estime o salário no Japão com horas extras, adicional noturno, trabalho em feriado e desconto estimado.">
+<link rel="canonical" href="https://utiliweb.vercel.app/tools/calculadora-zangyo/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Calculadora de Zangyō: Horas Extras no Japão | UtiliWeb">
+<meta property="og:description" content="Calculadora de zangyō online e grátis: estime o salário no Japão com horas extras, adicional noturno, trabalho em feriado e desconto estimado.">
+<meta property="og:url" content="https://utiliweb.vercel.app/tools/calculadora-zangyo/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Calculadora de Zangyō: Horas Extras no Japão | UtiliWeb">
+<meta name="twitter:description" content="Calculadora de zangyō online e grátis: estime o salário no Japão com horas extras, adicional noturno, trabalho em feriado e desconto estimado.">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -207,6 +218,17 @@
             .hero-value { font-size: 38px; }
         }
     </style>
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo da ferramenta */
+.uw-h1{font-size:28px;line-height:1.25;margin:0 0 24px;color:#ffffff}
+.uw-seo{width:calc(100% - 40px);max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 <body>
 
@@ -216,6 +238,7 @@
 </nav>
 
 <main>
+    <h1 class="uw-h1">Calculadora de Zangyō (Horas Extras no Japão)</h1>
     <div class="grid">
         <!-- Inputs -->
         <aside class="card">
@@ -329,6 +352,24 @@
     </div>
 </main>
 
+<section class="uw-seo" aria-label="Sobre esta ferramenta">
+<h2>Como funciona a calculadora de zangyō</h2>
+<p>Zangyō (残業) é a hora extra no Japão, e ela pode mudar bastante o salário do mês de quem trabalha em fábrica, obra, loja ou escritório. Esta calculadora estima o ganho mensal a partir do salário-hora (jikyu), separando horas normais, horas extras, adicional noturno e trabalho em feriado, e mostra um extrato com cada parcela e o desconto estimado.</p>
+<h3>Como usar</h3>
+<ol>
+<li>Informe o <strong>salário-hora</strong> em ienes e os <strong>dias trabalhados</strong> no mês.</li>
+<li>Preencha as <strong>horas normais</strong> e <strong>noturnas</strong> por dia.</li>
+<li>Some o total mensal de <strong>horas extras</strong>, <strong>extras noturnas</strong> e <strong>horas em feriado</strong>.</li>
+<li>Veja o bruto, cada adicional no extrato e a estimativa do salário líquido.</li>
+</ol>
+<h3>Para que serve</h3>
+<p>Serve para brasileiros no Japão conferirem o holerite, preverem o salário de um mês com muito zangyō e compararem propostas de emprego pelo ganho real, não só pelo jikyu. Na conta da ferramenta, a hora extra vale 1,25 vez o salário-hora, a extra noturna 1,50 vez e a hora em feriado 1,35 vez — percentuais usuais de adicional, que podem variar conforme o contrato e a empresa.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>O que conta como horário noturno?</strong> Em regra, o trabalho entre 22h e 5h recebe adicional noturno. Confira o horário adotado pela sua empresa.</p>
+<p><strong>Por que meu líquido é menor que o estimado?</strong> Além do imposto retido, o holerite desconta shakai hoken (saúde e nenkin), seguro-desemprego e outros itens que variam por pessoa e por empresa.</p>
+<p><strong>A empresa pode pagar adicional diferente?</strong> Pode haver regras próprias e acordos, desde que respeitem o mínimo legal. Em caso de dúvida, compare com o contrato e o regulamento interno.</p>
+<p>O resultado é uma estimativa para conferência e planejamento e não substitui o holerite oficial nem orientação trabalhista.</p>
+</section>
 <script>
     function f(n) { return '¥' + Math.round(n).toLocaleString('ja-JP'); }
 

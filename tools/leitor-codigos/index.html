@@ -4,28 +4,26 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#0f3326">
-<title>Leitor de Códigos | UtiliWeb</title>
-<meta name="description" content="Leia QR codes e códigos de barras direto pelo navegador, sem instalar nada.">
+<title>Leitor de QR Code e Código de Barras Online | UtiliWeb</title>
+<meta name="description" content="Leia QR Code e código de barras grátis pela câmera ou de uma imagem da galeria, direto no navegador e sem instalar aplicativo. Veja o histórico da sessão.">
+<link rel="canonical" href="https://utiliweb.vercel.app/tools/leitor-codigos/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Leitor de QR Code e Código de Barras Online | UtiliWeb">
+<meta property="og:description" content="Leia QR Code e código de barras grátis pela câmera ou de uma imagem da galeria, direto no navegador e sem instalar aplicativo. Veja o histórico da sessão.">
+<meta property="og:url" content="https://utiliweb.vercel.app/tools/leitor-codigos/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Leitor de QR Code e Código de Barras Online | UtiliWeb">
+<meta name="twitter:description" content="Leia QR Code e código de barras grátis pela câmera ou de uma imagem da galeria, direto no navegador e sem instalar aplicativo. Veja o histórico da sessão.">
 
 <!-- SEO adicional -->
 <meta name="robots" content="index, follow">
 <meta name="author" content="UtiliWeb">
-<link rel="canonical" href="https://utiliweb.vercel.app/leitor-de-codigos">
 
 <!-- Open Graph -->
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="UtiliWeb">
-<meta property="og:title" content="Leitor de Códigos | UtiliWeb">
-<meta property="og:description" content="Leia QR codes e códigos de barras direto pelo navegador, sem instalar nada.">
-<meta property="og:url" content="https://utiliweb.vercel.app/leitor-de-codigos">
-<meta property="og:image" content="https://utiliweb.vercel.app/og-leitor-codigos.jpg">
-<meta property="og:locale" content="pt_BR">
 
 <!-- Twitter Cards -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Leitor de Códigos | UtiliWeb">
-<meta name="twitter:description" content="Leia QR codes e códigos de barras direto pelo navegador, sem instalar nada.">
-<meta name="twitter:image" content="https://utiliweb.vercel.app/og-leitor-codigos.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -366,12 +364,23 @@ footer{
     .result-actions .btn-result:last-child{ grid-column:span 2; }
 }
 </style>
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo da ferramenta */
+body{flex-direction:column;align-items:center}
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 <body>
 
 <header>
     <div class="header-icon">📷</div>
-    <h1>Leitor de Códigos</h1>
+    <h1>Leitor de QR Code e Código de Barras</h1>
     <p>QR Code · Código de barras · sem instalação</p>
 </header>
 
@@ -468,6 +477,22 @@ footer{
 
 </div>
 
+<section class="uw-seo" aria-label="Sobre esta ferramenta">
+<h2>Leia QR Code e código de barras sem instalar nada</h2>
+<p>Às vezes o código está numa foto, num print ou numa embalagem, e baixar um aplicativo só para ler isso é exagero. Este leitor funciona direto no navegador, pela câmera do celular ou do computador, ou a partir de uma imagem que você já tem salva.</p>
+<h3>Como usar</h3>
+<ol>
+<li>Na aba <strong>Câmera</strong>, toque em <strong>Ligar câmera</strong>, permita o acesso quando o navegador pedir e aponte para o código.</li>
+<li>Na aba <strong>Imagem</strong>, selecione uma foto ou print da galeria (PNG, JPG, WEBP ou GIF) para ler o código que está nela.</li>
+<li>O conteúdo lido aparece na tela e fica guardado no <strong>histórico da sessão</strong>, para você consultar ou limpar quando quiser.</li>
+</ol>
+<h3>Para que serve</h3>
+<p>Serve para abrir o link de um cardápio ou cartaz, conferir o código de um produto, ler o QR Code de um comprovante e recuperar o conteúdo de um código que chegou por mensagem, como imagem.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>Preciso instalar aplicativo?</strong> Não. A leitura acontece na própria página, no seu dispositivo.</p>
+<p><strong>A câmera não ligou. O que fazer?</strong> Confira se você permitiu o acesso à câmera nas configurações do navegador e se nenhum outro aplicativo está usando a câmera ao mesmo tempo. Sem câmera, use a aba Imagem.</p>
+<p><strong>O código da foto não foi lido. Por quê?</strong> Imagem borrada, cortada ou com reflexo dificulta a leitura. Tente uma foto mais nítida, com o código inteiro e bem iluminado.</p>
+</section>
 <footer>Leitura feita no dispositivo · nenhum dado é enviado a servidores</footer>
 <div class="toast" id="toast"></div>
 

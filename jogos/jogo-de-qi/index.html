@@ -3,7 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jogo de QI — UtiliWeb</title>
+<title>Jogo de QI Online Grátis — Desafio de Raciocínio | UtiliWeb</title>
+<meta name="description" content="Jogo de QI online e grátis, só para diversão: responda a desafios de lógica, padrões e cálculo mental e veja seu resultado estimado ao final.">
+<link rel="canonical" href="https://utiliweb.vercel.app/jogos/jogo-de-qi/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Jogo de QI Online Grátis — Desafio de Raciocínio | UtiliWeb">
+<meta property="og:description" content="Jogo de QI online e grátis, só para diversão: responda a desafios de lógica, padrões e cálculo mental e veja seu resultado estimado ao final.">
+<meta property="og:url" content="https://utiliweb.vercel.app/jogos/jogo-de-qi/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Jogo de QI Online Grátis — Desafio de Raciocínio | UtiliWeb">
+<meta name="twitter:description" content="Jogo de QI online e grátis, só para diversão: responda a desafios de lógica, padrões e cálculo mental e veja seu resultado estimado ao final.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -545,6 +556,17 @@ h1 em { font-style: italic; color: var(--indigo); }
   .result-screen { animation: none; }
 }
 </style>
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo do conteúdo */
+
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 <body>
 
@@ -553,8 +575,8 @@ h1 em { font-style: italic; color: var(--indigo); }
 </nav>
 
 <header>
-  <div class="tag">Teste cognitivo</div>
-  <h1>Jogo de <em>QI</em></h1>
+  <div class="tag">Desafio de raciocínio</div>
+  <h1>Jogo de <em>QI</em> Online</h1>
   <p class="subtitle">Lógica, raciocínio, padrões e matemática mental</p>
 </header>
 
@@ -666,6 +688,23 @@ h1 em { font-style: italic; color: var(--indigo); }
   </div>
 </div>
 
+<section class="uw-seo" aria-label="Sobre este jogo">
+<h2>Como funciona o jogo de QI</h2>
+<p>Este é um desafio de raciocínio para se divertir: perguntas de sequências numéricas, lógica dedutiva, analogias, padrões, cálculo mental e raciocínio espacial, sem relógio correndo. No fim, o jogo mostra quantas você acertou, o desempenho em cada categoria e um número estimado inspirado nas escalas de QI — só como brincadeira, sem valor científico nem diagnóstico.</p>
+<h3>Como jogar</h3>
+<ol>
+<li>Escolha o modo <strong>rápido</strong> (20 perguntas) ou o <strong>completo</strong> (35 perguntas).</li>
+<li>Leia cada pergunta com calma — não há limite de tempo — e escolha a alternativa que completa o padrão ou resolve o problema.</li>
+<li>Acompanhe o progresso e os acertos na parte de cima da tela.</li>
+<li>No resultado, veja em quais categorias você foi melhor e jogue de novo para tentar superar a marca.</li>
+</ol>
+<h3>Para que serve</h3>
+<p>Serve como ginástica mental leve: exercitar atenção a padrões, contas de cabeça e lógica em poucos minutos, comparar o resultado com amigos e perceber quais tipos de problema você resolve com mais facilidade.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>O resultado é o meu QI de verdade?</strong> Não. É uma estimativa de entretenimento, calculada a partir dos seus acertos neste jogo. Um QI real só pode ser medido com testes padronizados aplicados por profissionais.</p>
+<p><strong>Preciso responder rápido?</strong> Não há cronômetro: o jogo valoriza acertar, não a velocidade. Pense o tempo que precisar em cada pergunta.</p>
+<p><strong>Qual modo vale mais a pena?</strong> O rápido é ideal para uma pausa curta; o completo, com mais perguntas, dá um retrato mais variado do seu desempenho por categoria.</p>
+</section>
 <script>
 // ─── BANCO DE QUESTÕES (50 perguntas) ───────────────────────────────────────
 const ALL_QUESTIONS = [

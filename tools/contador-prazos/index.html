@@ -3,11 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="description" content="Contador de Dias e Prazos - Calcule vistos, contratos e prazos com facilidade">
+<title>Calculadora de Prazos: Dias entre Datas Online | UtiliWeb</title>
+<meta name="description" content="Calculadora de prazos online e grátis: conte os dias entre duas datas ou descubra a data final de um prazo de visto, contrato, aluguel ou entrega.">
+<link rel="canonical" href="https://utiliweb.vercel.app/tools/contador-prazos/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Calculadora de Prazos: Dias entre Datas Online | UtiliWeb">
+<meta property="og:description" content="Calculadora de prazos online e grátis: conte os dias entre duas datas ou descubra a data final de um prazo de visto, contrato, aluguel ou entrega.">
+<meta property="og:url" content="https://utiliweb.vercel.app/tools/contador-prazos/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Calculadora de Prazos: Dias entre Datas Online | UtiliWeb">
+<meta name="twitter:description" content="Calculadora de prazos online e grátis: conte os dias entre duas datas ou descubra a data final de um prazo de visto, contrato, aluguel ou entrega.">
     <meta name="keywords" content="contador dias, prazos, visto japão, contrato, renovação, brasileiros no japão">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <title>Contador de Prazos</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -849,13 +859,24 @@
             }
         }
     </style>
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo da ferramenta */
+body{flex-direction:column;align-items:center}
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 <body>
     <div class="wrapper">
         <div class="left-panel">
             <header>
                 <div class="eyebrow">Calendário · Vistos · Contratos</div>
-                <h1>Contador de Prazos</h1>
+                <h1>Contador de Prazos e Dias</h1>
                 <p class="subtitle">Calcule a distância exata entre duas datas, ou descubra quando cai o seu próximo prazo.</p>
             </header>
 
@@ -956,6 +977,22 @@
         </div>
     </div>
 
+<section class="uw-seo" aria-label="Sobre esta ferramenta">
+<h2>Como funciona o contador de prazos</h2>
+<p>Este contador de prazos faz as duas contas de calendário mais pedidas: quantos dias faltam (ou já passaram) entre duas datas e em que dia cai o fim de um prazo contado a partir de hoje ou de uma data inicial. O resultado pode ser copiado e os lembretes recentes ficam guardados para consulta rápida.</p>
+<h3>Como usar</h3>
+<ol>
+<li>Na aba <strong>Diferença</strong>, informe a data inicial (ou deixe vazio para usar hoje) e a data final.</li>
+<li>Na aba <strong>Data futura</strong>, informe o prazo para descobrir a data exata em que ele termina.</li>
+<li>Confira o resultado e copie se quiser colar em uma mensagem ou anotação.</li>
+</ol>
+<h3>Para que serve</h3>
+<p>Serve para acompanhar vencimento de visto e do cartão de residência de quem mora no Japão, fim de contrato de trabalho e de aluguel, prazos de documentos, entregas, garantia de produto e contagem regressiva para viagem ou aniversário. Contar no calendário na mão é fácil de errar por causa dos meses de 30 e 31 dias e do ano bissexto; a ferramenta faz a conta exata.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>O dia inicial conta no prazo?</strong> Depende da regra de cada contrato ou órgão. A ferramenta mostra a diferença exata entre as datas; se o seu prazo conta o primeiro dia, some um dia ao resultado.</p>
+<p><strong>Posso calcular datas no passado?</strong> Sim. Informe uma data final anterior à inicial para saber há quantos dias algo aconteceu.</p>
+<p><strong>Os lembretes ficam salvos?</strong> Os cálculos recentes aparecem na lista de lembretes da página para você reabrir sem digitar de novo.</p>
+</section>
     <script>
         let lembretes = JSON.parse(localStorage.getItem('lembretes-prazos-responsivo')) || [];
         let abaAtiva = 'diferenca';

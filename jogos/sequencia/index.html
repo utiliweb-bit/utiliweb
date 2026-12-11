@@ -3,7 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sequência</title>
+  <title>Jogo da Sequência de Cores Online Grátis | UtiliWeb</title>
+<meta name="description" content="Jogo da sequência de cores online e grátis: observe a ordem em que os botões acendem, repita a ordem sem errar e avance de nível a cada rodada.">
+<link rel="canonical" href="https://utiliweb.vercel.app/jogos/sequencia/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Jogo da Sequência de Cores Online Grátis | UtiliWeb">
+<meta property="og:description" content="Jogo da sequência de cores online e grátis: observe a ordem em que os botões acendem, repita a ordem sem errar e avance de nível a cada rodada.">
+<meta property="og:url" content="https://utiliweb.vercel.app/jogos/sequencia/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Jogo da Sequência de Cores Online Grátis | UtiliWeb">
+<meta name="twitter:description" content="Jogo da sequência de cores online e grátis: observe a ordem em que os botões acendem, repita a ordem sem errar e avance de nível a cada rodada.">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -86,10 +97,21 @@
       .start-btn:hover { background: #3a3a38; }
     }
   </style>
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo do conteúdo */
+body{flex-direction:column;align-items:center}
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 <body>
 <div class="gw">
-  <h1 class="gt">Sequência</h1>
+  <h1 class="gt">Jogo da Sequência de Cores</h1>
   <p class="gs">Observe e repita a ordem das cores</p>
 
   <div class="stats">
@@ -103,6 +125,22 @@
   <div id="action"><button class="start-btn" onclick="startGame()">▶ Iniciar</button></div>
 </div>
 
+<section class="uw-seo" aria-label="Sobre este jogo">
+<h2>Como funciona o jogo da sequência</h2>
+<p>Seis botões coloridos acendem um depois do outro, numa ordem sorteada pelo jogo. Sua tarefa é repetir exatamente essa ordem. A cada nível, a sequência ganha mais um passo — e fica cada vez mais difícil guardar tudo de cabeça.</p>
+<h3>Como jogar</h3>
+<ol>
+<li>Clique em <strong>Iniciar</strong> e observe os botões acendendo, sem tocar em nada.</li>
+<li>Quando aparecer “Sua vez!”, clique nos botões na mesma ordem em que acenderam.</li>
+<li>Acertou tudo? Você sobe de nível e a sequência cresce. Errou uma posição, a partida termina e o seu recorde fica registrado na tela.</li>
+</ol>
+<h3>Para que serve</h3>
+<p>É um treino curto de memória de curto prazo e concentração, no estilo dos clássicos jogos de repetir sequência. Vale tentar bater o próprio recorde um nível de cada vez — e desafiar alguém a chegar mais longe.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>Existe um nível final?</strong> Não: a sequência continua crescendo enquanto você acertar. O limite é a sua memória.</p>
+<p><strong>Alguma dica para ir mais longe?</strong> Agrupe as cores em blocos curtos e repita a ordem em voz alta enquanto os botões acendem; isso ajuda a fixar sequências longas.</p>
+<p><strong>Dá para jogar no celular?</strong> Dá. Os botões são grandes e respondem ao toque.</p>
+</section>
 <script>
 const N = 6;
 let seq = [], playerSeq = [], best = 0, accepting = false;

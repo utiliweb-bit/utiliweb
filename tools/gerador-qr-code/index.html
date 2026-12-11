@@ -3,8 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Gerador de QR Code | UtiliWeb</title>
-<meta name="description" content="Gere QR Codes online grátis para links, textos e PIX. Rápido, responsivo e sem instalação.">
+<title>Gerador de QR Code Online Grátis para Link, Texto e PIX | UtiliWeb</title>
+<meta name="description" content="Gere QR Code grátis para links, textos e código PIX copia e cola. Escolha tamanho, cores e correção de erro, baixe em PNG e teste antes de imprimir.">
+<link rel="canonical" href="https://utiliweb.vercel.app/tools/gerador-qr-code/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Gerador de QR Code Online Grátis para Link, Texto e PIX | UtiliWeb">
+<meta property="og:description" content="Gere QR Code grátis para links, textos e código PIX copia e cola. Escolha tamanho, cores e correção de erro, baixe em PNG e teste antes de imprimir.">
+<meta property="og:url" content="https://utiliweb.vercel.app/tools/gerador-qr-code/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Gerador de QR Code Online Grátis para Link, Texto e PIX | UtiliWeb">
+<meta name="twitter:description" content="Gere QR Code grátis para links, textos e código PIX copia e cola. Escolha tamanho, cores e correção de erro, baixe em PNG e teste antes de imprimir.">
 <meta name="keywords" content="qr code, gerador qr code, utiliweb, pix qr code">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -506,6 +516,17 @@ select {
   .tabs { flex-wrap: wrap; }
 }
 </style>
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo da ferramenta */
+body{flex-direction:column;align-items:center}
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 
 <body>
@@ -736,6 +757,23 @@ select {
   <div class="toast" id="toast" role="status"></div>
 </div>
 
+<section class="uw-seo" aria-label="Sobre esta ferramenta">
+<h2>Como gerar um QR Code para link, texto ou PIX</h2>
+<p>O QR Code transforma um endereço ou um código em uma imagem que a câmera do celular lê em segundos. É o jeito mais rápido de levar alguém do papel, da vitrine ou da embalagem direto para uma página, um cardápio, uma rede social ou um pagamento.</p>
+<h3>Como usar</h3>
+<ol>
+<li>Escolha o tipo de conteúdo: <strong>Link</strong>, <strong>Texto</strong> ou <strong>PIX</strong>.</li>
+<li>Cole a URL completa (com https://), o texto ou o código “Pix copia e cola” gerado pelo seu banco.</li>
+<li>Ajuste <strong>tamanho</strong>, <strong>cores</strong> e <strong>correção de erro</strong> se quiser, e clique em <strong>Gerar QR Code</strong>.</li>
+<li>Baixe a imagem em <strong>PNG</strong> e teste escaneando com o próprio celular antes de imprimir ou compartilhar.</li>
+</ol>
+<h3>Para que serve</h3>
+<p>Serve para cardápios e mesas de restaurante, cartões de visita, panfletos, embalagens, cartazes e para receber pagamentos via PIX sem digitar chave nenhuma: o cliente aponta a câmera e paga.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>O QR Code de PIX é seguro?</strong> Ele apenas reproduz o código copia e cola que você colou, gerado pelo seu banco. Confira o valor e o recebedor no aplicativo antes de confirmar qualquer pagamento.</p>
+<p><strong>Qual correção de erro devo escolher?</strong> Para uso geral, a média resolve. Para impressão, adesivos ou superfícies que podem riscar e desbotar, prefira correção alta ou máxima.</p>
+<p><strong>Posso mudar as cores?</strong> Pode, mas mantenha bom contraste entre os módulos e o fundo. Em material importante, preto sobre branco é a combinação mais fácil de ler em qualquer câmera.</p>
+</section>
 <script>
 /* ─── ELEMENTS ──────────────────────────────────────────────────────────── */
 const elInput      = document.getElementById("inputContent");

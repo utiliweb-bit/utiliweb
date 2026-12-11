@@ -3,8 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sequência</title>
-  <style>
+<title>Jogo da Sequência de Cores Online Grátis | UtiliWeb</title>
+<meta name="description" content="Jogue Sequência online e grátis: observe a ordem em que as cores acendem, repita a sequência de memória e avance de nível a cada rodada acertada.">
+<link rel="canonical" href="https://utiliweb.vercel.app/tools/sequencia/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Jogo da Sequência de Cores Online Grátis | UtiliWeb">
+<meta property="og:description" content="Jogue Sequência online e grátis: observe a ordem em que as cores acendem, repita a sequência de memória e avance de nível a cada rodada acertada.">
+<meta property="og:url" content="https://utiliweb.vercel.app/tools/sequencia/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Jogo da Sequência de Cores Online Grátis | UtiliWeb">
+<meta name="twitter:description" content="Jogue Sequência online e grátis: observe a ordem em que as cores acendem, repita a sequência de memória e avance de nível a cada rodada acertada.">
+<style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
@@ -86,10 +97,21 @@
       .start-btn:hover { background: #3a3a38; }
     }
   </style>
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo da ferramenta */
+body{flex-direction:column;align-items:center}
+.uw-seo{width:100%;max-width:680px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;box-sizing:border-box}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 <body>
 <div class="gw">
-  <h1 class="gt">Sequência</h1>
+  <h1 class="gt">Jogo da Sequência de Cores</h1>
   <p class="gs">Observe e repita a ordem das cores</p>
 
   <div class="stats">
@@ -103,6 +125,24 @@
   <div id="action"><button class="start-btn" onclick="startGame()">▶ Iniciar</button></div>
 </div>
 
+
+<section class="uw-seo" aria-label="Sobre este jogo">
+<h2>Como jogar Sequência, o jogo de memória das cores</h2>
+<p>Sequência é um jogo de memória simples e viciante: seis cores acendem numa ordem, e o seu trabalho é repetir essa ordem exatamente igual. A cada rodada acertada, a sequência cresce — e o desafio é lembrar de tudo sem se perder no meio.</p>
+<h3>Como jogar</h3>
+<ol>
+<li>Clique em <strong>Iniciar</strong> e observe as cores acendendo, sem tocar em nada.</li>
+<li>Quando aparecer <strong>“Sua vez!”</strong>, toque nas cores na mesma ordem em que elas acenderam.</li>
+<li>Acertou tudo? Você sobe de <strong>nível</strong> e a sequência ganha mais um passo.</li>
+<li>Errou? O jogo mostra em que posição foi o erro e guarda o seu <strong>recorde</strong> da sessão para você tentar superar.</li>
+</ol>
+<h3>Para que serve</h3>
+<p>É um passatempo rápido para treinar atenção e memória de curto prazo, daqueles que cabem em qualquer pausa de poucos minutos. Como a sequência é sorteada a cada partida, nenhuma rodada é igual à anterior.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>Quantas cores são?</strong> Seis botões coloridos. A dificuldade não está na quantidade de cores, e sim no comprimento da sequência, que aumenta a cada nível.</p>
+<p><strong>O recorde fica salvo?</strong> O recorde aparece na tela durante a sessão de jogo. Ao fechar ou recarregar a página, ele volta a zero — um bom motivo para tentar bater o seu melhor antes de sair.</p>
+<p><strong>Preciso instalar alguma coisa?</strong> Não. O jogo roda direto no navegador, no celular ou no computador, e é grátis.</p>
+</section>
 <script>
 const N = 6;
 let seq = [], playerSeq = [], best = 0, accepting = false;

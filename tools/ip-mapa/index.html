@@ -4,9 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
-<title>IP no Mapa | UtiliWeb</title>
-
-<meta name="description" content="Descubra a localização aproximada do seu endereço IP, cidade, país, provedor de internet e visualize tudo em um mapa interativo.">
+<title>Localização do Meu IP no Mapa Online | UtiliWeb</title>
+<meta name="description" content="Veja seu endereço IP e a localização aproximada da conexão no mapa, com cidade, país e provedor de internet, e copie o IP com um clique, grátis.">
+<link rel="canonical" href="https://utiliweb.vercel.app/tools/ip-mapa/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Localização do Meu IP no Mapa Online | UtiliWeb">
+<meta property="og:description" content="Veja seu endereço IP e a localização aproximada da conexão no mapa, com cidade, país e provedor de internet, e copie o IP com um clique, grátis.">
+<meta property="og:url" content="https://utiliweb.vercel.app/tools/ip-mapa/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Localização do Meu IP no Mapa Online | UtiliWeb">
+<meta name="twitter:description" content="Veja seu endereço IP e a localização aproximada da conexão no mapa, com cidade, país e provedor de internet, e copie o IP com um clique, grátis.">
 <meta name="keywords" content="ip no mapa, localização do ip, geolocalização ip, descobrir ip, mapa ip">
 <meta name="robots" content="index,follow">
 
@@ -291,6 +300,17 @@ iframe{
 }
 </script>
 
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo da ferramenta */
+body{flex-direction:column;align-items:center}
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 <body>
 
@@ -298,7 +318,7 @@ iframe{
 
 <div class="left">
 
-<h1>🗺️ IP no Mapa</h1>
+<h1>🗺️ Localização do Meu IP no Mapa</h1>
 
 <p class="subtitle">
 Localização aproximada do seu IP em tempo real
@@ -358,6 +378,22 @@ Os resultados normalmente identificam a cidade, região e país do provedor util
 
 </div>
 
+<section class="uw-seo" aria-label="Sobre esta ferramenta">
+<h2>Onde seu endereço IP aparece no mapa</h2>
+<p>Todo aparelho conectado à internet usa um endereço IP, e esse endereço carrega uma localização aproximada: em geral, a cidade e a região do provedor de internet. Esta ferramenta mostra seu IP público, os dados da conexão e o ponto correspondente em um mapa interativo.</p>
+<h3>Como usar</h3>
+<ol>
+<li>Abra a página e aguarde o carregamento das informações da sua conexão.</li>
+<li>Confira o <strong>endereço IP</strong>, a cidade, o país e o provedor, e veja o ponto marcado no <strong>mapa</strong>.</li>
+<li>Use <strong>Copiar IP</strong> se precisar colar o endereço em outro lugar, ou <strong>Atualizar</strong> para consultar de novo, por exemplo depois de trocar de rede.</li>
+</ol>
+<h3>Para que serve</h3>
+<p>Serve para confirmar se uma VPN está mostrando o país esperado, entender por que um site abre em outro idioma ou moeda, e informar seu IP ao suporte técnico quando ele pede esse dado.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>A localização é o meu endereço exato?</strong> Não. Ela é aproximada e normalmente aponta para a região do provedor, não para a sua casa. Bancos de dados de IP estimam a área da conexão.</p>
+<p><strong>Por que a cidade mostrada é outra?</strong> Porque o provedor pode registrar a faixa de IPs em uma cidade vizinha ou em um centro regional. É comum a cidade vizinha aparecer em vez da sua.</p>
+<p><strong>O IP muda?</strong> Pode mudar ao reiniciar o roteador, trocar de rede ou usar dados móveis. Por isso o botão Atualizar refaz a consulta na hora.</p>
+</section>
 <script>
 
 let currentIP = "";

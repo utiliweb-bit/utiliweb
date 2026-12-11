@@ -3,7 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Meu IP | Diagnóstico de Rede Profissional</title>
+<title>Qual é o Meu IP? Descubra Seu Endereço IP | UtiliWeb</title>
+<meta name="description" content="Descubra qual é o seu endereço IP público online e grátis, com cidade, provedor de internet e fuso horário aproximados da sua conexão atual.">
+<link rel="canonical" href="https://utiliweb.vercel.app/tools/descobrir-ip/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Qual é o Meu IP? Descubra Seu Endereço IP | UtiliWeb">
+<meta property="og:description" content="Descubra qual é o seu endereço IP público online e grátis, com cidade, provedor de internet e fuso horário aproximados da sua conexão atual.">
+<meta property="og:url" content="https://utiliweb.vercel.app/tools/descobrir-ip/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Qual é o Meu IP? Descubra Seu Endereço IP | UtiliWeb">
+<meta name="twitter:description" content="Descubra qual é o seu endereço IP público online e grátis, com cidade, provedor de internet e fuso horário aproximados da sua conexão atual.">
 
 <!-- Google Fonts: Inter -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -245,6 +256,17 @@ h1 {
     .actions { flex-direction: column; }
 }
 </style>
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo da ferramenta */
+body{flex-direction:column;align-items:center}
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 <body>
 
@@ -371,5 +393,22 @@ async function copiarIP() {
 window.onload = buscarIP;
 </script>
 
+
+<section class="uw-seo" aria-label="Sobre esta ferramenta">
+<h2>Descobrir seu endereço IP público</h2>
+<p>Todo aparelho conectado à internet se apresenta com um endereço IP público, que é o número que sites e serviços enxergam quando você acessa. Esta página mostra o seu IP atual e informações aproximadas da conexão, como cidade, provedor de internet (ISP) e fuso horário.</p>
+<h3>Como usar</h3>
+<ol>
+<li>Ao abrir a página, a consulta é feita automaticamente e o seu IP aparece no topo.</li>
+<li>Confira abaixo a localização aproximada, o provedor e o fuso horário detectados.</li>
+<li>Use o botão de copiar para colar o IP onde precisar, ou atualize os dados se trocar de rede.</li>
+</ol>
+<h3>Para que serve</h3>
+<p>Serve para configurar acesso remoto, liberar IP em serviço ou servidor, diagnosticar problema de conexão e confirmar se uma VPN está realmente ativa — se o IP e a cidade mudarem, ela está funcionando. Também ajuda a entender por que um site mostra conteúdo de outra região.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>Por que a cidade mostrada não é a minha?</strong> A localização é estimada a partir do provedor, não do GPS do aparelho. Ela costuma apontar a cidade do ponto de saída da operadora, que pode ser vizinha ou até de outro estado.</p>
+<p><strong>Meu IP muda?</strong> Pode mudar. A maioria das conexões residenciais e móveis usa IP dinâmico, que troca ao reiniciar o roteador ou de tempos em tempos. Com VPN, o IP exibido é o do servidor da VPN.</p>
+<p><strong>A página guarda meus dados?</strong> Não. A consulta é feita via conexão segura (HTTPS) e o resultado é exibido só no seu navegador.</p>
+</section>
 </body>
 </html>

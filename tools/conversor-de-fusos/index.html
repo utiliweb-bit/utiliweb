@@ -3,8 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Conversor de Fusos | UtiliWeb</title>
-<meta name="description" content="Converta horários entre cidades do mundo em tempo real.">
+<title>Conversor de Fusos Horários Online Grátis | UtiliWeb</title>
+<meta name="description" content="Conversor de fusos horários online e grátis: descubra que horas são em Tóquio, São Paulo e outras cidades do mundo, com horário de verão automático.">
+<link rel="canonical" href="https://utiliweb.vercel.app/tools/conversor-de-fusos/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Conversor de Fusos Horários Online Grátis | UtiliWeb">
+<meta property="og:description" content="Conversor de fusos horários online e grátis: descubra que horas são em Tóquio, São Paulo e outras cidades do mundo, com horário de verão automático.">
+<meta property="og:url" content="https://utiliweb.vercel.app/tools/conversor-de-fusos/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Conversor de Fusos Horários Online Grátis | UtiliWeb">
+<meta name="twitter:description" content="Conversor de fusos horários online e grátis: descubra que horas são em Tóquio, São Paulo e outras cidades do mundo, com horário de verão automático.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -461,6 +471,17 @@ h2{
   .left,.right{padding:24px 18px;}
 }
 </style>
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo da ferramenta */
+body{flex-direction:column;align-items:center}
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 <body>
 <div class="wrapper">
@@ -791,5 +812,22 @@ ${buildTimeline(oh,omi,destDate.getHours(),destDate.getMinutes(),fLbl,tLbl)}
 
 buildSelects();
 </script>
+
+<section class="uw-seo" aria-label="Sobre esta ferramenta">
+<h2>Como converter horários entre cidades</h2>
+<p>Quem mora no Japão e fala com a família no Brasil vive fazendo conta de cabeça: Tóquio está 12 horas à frente de Brasília, então o meio-dia de um lado é meia-noite do outro. Este conversor de fusos horários faz essa conta por você, para qualquer cidade do mundo, já considerando o horário de verão (DST) de cada lugar na data escolhida.</p>
+<h3>Como usar</h3>
+<ol>
+<li>Escolha a <strong>cidade de origem</strong> e a cidade para a qual quer converter.</li>
+<li>Informe a <strong>data e o horário</strong> de origem.</li>
+<li>Clique em converter e veja o horário correspondente, a diferença entre os fusos e como esse mesmo momento aparece em outras cidades do mundo.</li>
+</ol>
+<h3>Para que serve</h3>
+<p>Serve para marcar ligação ou videochamada sem acordar ninguém, acompanhar reunião de trabalho em outro país, conferir horário de voo e de transmissão ao vivo e planejar viagem. Como o horário de verão muda a diferença em parte do ano em vários países, converter pela data certa evita o erro clássico de chegar uma hora adiantado ou atrasado.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>Qual é a diferença de horário entre Brasil e Japão?</strong> O Japão está 12 horas à frente do horário de Brasília. Quando são 9h da manhã em São Paulo, já são 21h do mesmo dia em Tóquio; quando é meio-dia em Tóquio, é meia-noite em Brasília.</p>
+<p><strong>O conversor considera o horário de verão?</strong> Sim. O ajuste de DST é aplicado automaticamente pelo navegador, conforme as regras de cada cidade na data informada.</p>
+<p><strong>Posso converter um horário de uma data futura?</strong> Pode. Basta trocar a data de origem: o resultado já leva em conta se naquela época alguma das cidades estará em horário de verão.</p>
+</section>
 </body>
 </html>

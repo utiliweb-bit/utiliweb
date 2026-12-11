@@ -3,7 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Gerador de Currículo (Rirekisho) — UtiliWeb</title>
+  <title>Gerador de Rirekisho em PDF para Trabalhar no Japão | UtiliWeb</title>
+<meta name="description" content="Monte seu rirekisho, o currículo japonês, em português: dados pessoais, estudos, experiência e qualificações, e baixe o PDF pronto para imprimir.">
+<link rel="canonical" href="https://utiliweb.vercel.app/tools/gerador-rirekisho/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Gerador de Rirekisho em PDF para Trabalhar no Japão | UtiliWeb">
+<meta property="og:description" content="Monte seu rirekisho, o currículo japonês, em português: dados pessoais, estudos, experiência e qualificações, e baixe o PDF pronto para imprimir.">
+<meta property="og:url" content="https://utiliweb.vercel.app/tools/gerador-rirekisho/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Gerador de Rirekisho em PDF para Trabalhar no Japão | UtiliWeb">
+<meta name="twitter:description" content="Monte seu rirekisho, o currículo japonês, em português: dados pessoais, estudos, experiência e qualificações, e baixe o PDF pronto para imprimir.">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,11 +60,22 @@
     .remove-button { position: absolute; top: 12px; right: 12px; color: #ef4444; border: none; background: none; cursor: pointer; font-size: 0.75rem; font-weight: 600; }
     @media (max-width: 768px) { .form-row { grid-template-columns: 1fr; } }
   </style>
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo da ferramenta */
+body{flex-direction:column;align-items:center}
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 <body>
 
 <header>
-  <h1>Gerador de Rirekisho</h1>
+  <h1>Gerador de Rirekisho (Currículo Japonês)</h1>
   <p>Crie seu currículo japonês profissional em PDF.</p>
 </header>
 
@@ -142,6 +164,23 @@
   </form>
 </div>
 
+<section class="uw-seo" aria-label="Sobre esta ferramenta">
+<h2>Rirekisho: o currículo japonês para brasileiros no Japão</h2>
+<p>No Japão, a candidatura a um emprego costuma começar pelo <strong>rirekisho</strong> (履歴書), um currículo em formato padronizado, diferente do modelo livre usado no Brasil. Para quem está chegando ou ainda não domina o japonês escrito, preencher esse formulário pode travar logo na primeira vaga — esta ferramenta monta o documento a partir de campos em português e entrega o PDF pronto.</p>
+<h3>Como usar</h3>
+<ol>
+<li>Preencha os <strong>dados pessoais</strong>: nome, nome em katakana, nascimento, endereço no Japão, telefone e e-mail.</li>
+<li>Adicione sua <strong>educação</strong> e <strong>experiência profissional</strong>, com um bloco para cada escola ou emprego.</li>
+<li>Informe <strong>qualificações</strong> (como JLPT ou carteira de motorista) e escreva sua motivação para a vaga.</li>
+<li>Clique em <strong>Gerar PDF do Currículo</strong>, confira o arquivo e imprima ou envie conforme o pedido da empresa.</li>
+</ol>
+<h3>Para que serve</h3>
+<p>Serve para candidaturas em fábricas, lojas, restaurantes e escritórios no Japão, onde o rirekisho ainda é pedido em papel ou em PDF. Ter o arquivo salvo facilita atualizar e reenviar para novas vagas.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>Preciso escrever o nome em katakana?</strong> Sim, o campo existe porque empresas japonesas leem o nome estrangeiro em katakana. Escreva só em katakana, do jeito que seu nome é pronunciado.</p>
+<p><strong>Devo incluir empregos do Brasil?</strong> Inclua os que forem relevantes para a vaga, com datas no formato ano/mês, como nos exemplos dos campos.</p>
+<p><strong>O PDF sai pronto para entregar?</strong> Sai no formato do rirekisho, mas revise todos os dados antes de entregar: telefone, endereço e datas precisam estar corretos e atualizados.</p>
+</section>
 <script>
   // Função de máscara de data simplificada e funcional
   function maskDate(input, isFullDate = true) {
@@ -245,7 +284,7 @@
     element.style.backgroundColor = '#fff';
     element.innerHTML = `
       <div style="border-bottom: 2px solid #000; padding-bottom: 10px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: flex-end;">
-        <h1 style="font-size: 24px; margin: 0;">履 歴 書</h1>
+        <div style="font-size: 24px; margin: 0; font-weight: bold;">履 歴 書</div>
         <span style="font-size: 11px;">${data.date} 現在</span>
       </div>
       <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px;">

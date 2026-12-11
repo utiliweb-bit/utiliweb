@@ -4,9 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
-<title>Teste de Velocidade | UtiliWeb</title>
-
-<meta name="description" content="Teste ping e qualidade da sua conexão em segundos.">
+<title>Teste de Ping Online: Qualidade da Conexão | UtiliWeb</title>
+<meta name="description" content="Faça o teste de ping online e veja a latência média, a variação (jitter) e a qualidade da sua conexão em segundos, direto do navegador, sem instalar.">
+<link rel="canonical" href="https://utiliweb.vercel.app/tools/ip-speedtest/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Teste de Ping Online: Qualidade da Conexão | UtiliWeb">
+<meta property="og:description" content="Faça o teste de ping online e veja a latência média, a variação (jitter) e a qualidade da sua conexão em segundos, direto do navegador, sem instalar.">
+<meta property="og:url" content="https://utiliweb.vercel.app/tools/ip-speedtest/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Teste de Ping Online: Qualidade da Conexão | UtiliWeb">
+<meta name="twitter:description" content="Faça o teste de ping online e veja a latência média, a variação (jitter) e a qualidade da sua conexão em segundos, direto do navegador, sem instalar.">
 <meta name="robots" content="index, follow">
 
 <style>
@@ -133,6 +142,17 @@ button:disabled {
 }
 </style>
 
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo da ferramenta */
+body{flex-direction:column;align-items:center}
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 
 <body>
@@ -142,7 +162,7 @@ button:disabled {
     <!-- INPUT -->
     <div class="left">
 
-        <h1>⚡ Teste de Velocidade</h1>
+        <h1>⚡ Teste de Ping e Qualidade da Conexão</h1>
         <p>Ping e qualidade da sua conexão em segundos</p>
 
         <button id="startBtn" onclick="testSpeed()">Iniciar teste</button>
@@ -168,6 +188,22 @@ button:disabled {
 
 </div>
 
+<section class="uw-seo" aria-label="Sobre esta ferramenta">
+<h2>O que o teste de ping mede</h2>
+<p>O ping é o tempo que um sinal leva para ir do seu aparelho até um servidor e voltar, medido em milissegundos. Ele não mede a velocidade de download do plano, e sim a <strong>rapidez de resposta</strong> da conexão — o que mais pesa em jogos online, chamadas de vídeo e navegação que parece “travada” mesmo com internet rápida.</p>
+<h3>Como usar</h3>
+<ol>
+<li>Clique em <strong>Iniciar teste</strong> e aguarde alguns segundos.</li>
+<li>A ferramenta faz uma conexão de aquecimento e depois mede algumas amostras, descartando a primeira, que costuma ser mais lenta.</li>
+<li>Veja o <strong>ping médio</strong>, a <strong>variação (jitter)</strong> entre as amostras e a avaliação de qualidade com o uso recomendado.</li>
+</ol>
+<h3>Para que serve</h3>
+<p>Serve para descobrir se a lentidão que você sente é latência: ping abaixo de 100 ms tende a ser excelente para streaming, jogos e chamadas; entre 100 e 300 ms, a navegação e os vídeos funcionam, mas jogos podem atrasar; acima disso, até o uso básico pode travar.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>Ping alto significa internet lenta?</strong> Nem sempre. Você pode ter download rápido e ping alto ao mesmo tempo — por exemplo, em Wi-Fi fraco ou longe do roteador. São medidas diferentes.</p>
+<p><strong>O que é o jitter?</strong> É a variação entre as medições. Jitter alto indica conexão instável, o que causa cortes em chamadas e engasgos em jogos, mesmo com ping médio razoável.</p>
+<p><strong>Como melhorar o resultado?</strong> Aproxime-se do roteador, prefira cabo de rede quando possível, feche downloads em andamento e repita o teste para comparar.</p>
+</section>
 <script>
 
 const startBtn = document.getElementById("startBtn");

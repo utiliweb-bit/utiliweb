@@ -3,8 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Envio de Dinheiro ao Brasil — UtiliWeb</title>
-<meta name="description" content="Compare câmbio, taxas e IOF entre serviços de remessa e veja quanto realmente chega em reais.">
+<title>Simulador de Remessa para o Brasil: Câmbio, Taxas e IOF | UtiliWeb</title>
+<meta name="description" content="Simule o envio de dinheiro ao Brasil em iene, dólar ou euro: compare câmbio, taxas e IOF e veja quanto chegaria em reais antes de fazer a remessa.">
+<link rel="canonical" href="https://utiliweb.vercel.app/tools/remessa-brasil/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Simulador de Remessa para o Brasil: Câmbio, Taxas e IOF | UtiliWeb">
+<meta property="og:description" content="Simule o envio de dinheiro ao Brasil em iene, dólar ou euro: compare câmbio, taxas e IOF e veja quanto chegaria em reais antes de fazer a remessa.">
+<meta property="og:url" content="https://utiliweb.vercel.app/tools/remessa-brasil/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Simulador de Remessa para o Brasil: Câmbio, Taxas e IOF | UtiliWeb">
+<meta name="twitter:description" content="Simule o envio de dinheiro ao Brasil em iene, dólar ou euro: compare câmbio, taxas e IOF e veja quanto chegaria em reais antes de fazer a remessa.">
 <style>
 /* ── RESET & BASE ── */
 *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
@@ -381,6 +391,16 @@ a { color: inherit; text-decoration: none; }
   .btn-exportar { grid-column: 1 / -1; }
 }
 </style>
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo da ferramenta */
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;box-sizing:border-box}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 <body>
 
@@ -540,6 +560,24 @@ a { color: inherit; text-decoration: none; }
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+
+<section class="uw-seo" aria-label="Sobre esta ferramenta">
+<h2>Quanto chega no Brasil? Simulando câmbio, taxas e IOF</h2>
+<p>Quem manda dinheiro para o Brasil sabe que o câmbio anunciado nem sempre é o câmbio que vale: entram taxa percentual, taxa fixa e IOF, e o valor que finalmente cai em reais pode ser bem diferente do esperado. Este simulador de remessa junta tudo isso numa conta só, para você comparar serviços antes de enviar.</p>
+<h3>Como usar</h3>
+<ol>
+<li>Escolha a <strong>moeda de origem</strong> — iene (JPY), dólar (USD) ou euro (EUR) — e o <strong>valor a enviar</strong>.</li>
+<li>Informe o <strong>câmbio</strong> oferecido, o <strong>IOF</strong>, a <strong>taxa do serviço (%)</strong> e a <strong>taxa fixa</strong>, se houver. Os botões de serviços preenchem valores de exemplo para você partir de algum lugar.</li>
+<li>Veja o <strong>valor recebido em reais</strong>, o câmbio efetivo, o total em taxas e o comparativo entre serviços.</li>
+<li>Se quiser guardar a simulação, copie o resultado ou exporte em CSV.</li>
+</ol>
+<h3>Para que serve</h3>
+<p>Serve para comparar o que realmente importa: não a taxa isolada, e sim quantos reais chegam do outro lado. Um serviço com câmbio um pouco pior, mas sem taxa fixa, pode compensar em valores menores — e o contrário também acontece. O câmbio efetivo resume essa comparação em um número só.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>Posso enviar dinheiro por esta página?</strong> Não. É apenas um simulador: ele calcula e compara valores, mas não se conecta a nenhum serviço de remessa. A transferência de verdade é feita no site ou aplicativo do serviço escolhido.</p>
+<p><strong>As cotações são em tempo real?</strong> Não. Câmbio e taxas são valores de referência inseridos manualmente ou preenchidos como exemplo. Confira sempre os valores atuais no site oficial do serviço antes de enviar.</p>
+<p><strong>O resultado é garantido?</strong> Não, é uma estimativa para planejamento, sem promessa de valor final e sem aconselhamento financeiro. Câmbio e taxas podem mudar até o momento do envio.</p>
+</section>
 <script>
 'use strict';
 
