@@ -3,8 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Simulador de Juros Compostos | UtiliWeb</title>
-<meta name="description" content="Simule juros compostos com aportes mensais, visualize gráficos interativos e exporte sua evolução financeira.">
+<title>Calculadora de Juros Compostos Online Grátis | UtiliWeb</title>
+<meta name="description" content="Calculadora de juros compostos online e grátis: simule investimento com aportes mensais, veja o rendimento mês a mês, o gráfico e exporte em CSV.">
+<link rel="canonical" href="https://utiliweb.vercel.app/tools/juros-compostos/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Calculadora de Juros Compostos Online Grátis | UtiliWeb">
+<meta property="og:description" content="Calculadora de juros compostos online e grátis: simule investimento com aportes mensais, veja o rendimento mês a mês, o gráfico e exporte em CSV.">
+<meta property="og:url" content="https://utiliweb.vercel.app/tools/juros-compostos/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Calculadora de Juros Compostos Online Grátis | UtiliWeb">
+<meta name="twitter:description" content="Calculadora de juros compostos online e grátis: simule investimento com aportes mensais, veja o rendimento mês a mês, o gráfico e exporte em CSV.">
+
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -280,6 +291,17 @@ th:first-child, td:first-child { text-align: left; }
   .page-header h1 { font-size: 24px; }
 }
 </style>
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo da ferramenta */
+body{flex-direction:column;align-items:center}
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 
 <body>
@@ -294,7 +316,7 @@ th:first-child, td:first-child { text-align: left; }
     </a>
 
     <header class="page-header">
-      <h1>Simulador</h1>
+      <h1>Calculadora de Juros Compostos</h1>
       <p>Projete seu futuro financeiro com o poder dos juros compostos.</p>
     </header>
 
@@ -402,6 +424,24 @@ th:first-child, td:first-child { text-align: left; }
   <div class="toast" id="toast"></div>
 </div>
 
+
+<section class="uw-seo" aria-label="Sobre esta ferramenta">
+<h2>Como funciona a calculadora de juros compostos</h2>
+<p>Os juros compostos são os famosos “juros sobre juros”: a cada mês, o rendimento é calculado sobre o saldo acumulado, e não só sobre o valor inicial. É por isso que o dinheiro investido cresce cada vez mais rápido com o tempo — e é isso que esta calculadora de juros compostos mostra, mês a mês.</p>
+<h3>Como usar</h3>
+<ol>
+<li>Informe o <strong>capital inicial</strong>, ou seja, quanto você já tem para começar.</li>
+<li>Digite o <strong>aporte mensal</strong>: quanto pretende guardar ou investir todo mês.</li>
+<li>Escolha a <strong>taxa de juros</strong> (ao mês ou ao ano) e o <strong>período</strong> da simulação.</li>
+<li>Veja o saldo final, o total investido, os juros acumulados, o gráfico de evolução e a tabela detalhada mês a mês. Se quiser, exporte tudo em CSV.</li>
+</ol>
+<h3>Para que serve simular juros compostos?</h3>
+<p>Serve para planejar metas como reserva de emergência, aposentadoria, entrada de um imóvel ou qualquer objetivo de médio e longo prazo. Testando valores diferentes de aporte e de tempo, você descobre o peso de começar cedo: muitas vezes, alguns anos a mais de investimento valem mais do que aportes maiores depois.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>Qual é a fórmula dos juros compostos?</strong> O montante é calculado por M = C × (1 + i)<sup>t</sup>, em que C é o capital, i é a taxa por período e t é o número de períodos. Com aportes mensais, cada depósito rende pelo tempo que fica investido — a calculadora faz essa conta automaticamente.</p>
+<p><strong>A simulação considera impostos e inflação?</strong> Não. O resultado é uma projeção bruta, sem desconto de imposto de renda, taxas ou inflação. Use-a como planejamento, não como promessa de rendimento.</p>
+<p><strong>Posso usar para comparar investimentos?</strong> Sim. Rode a simulação com taxas diferentes (por exemplo, poupança, CDB ou Tesouro) e compare o saldo final de cada cenário.</p>
+</section>
 <script>
 /* ─── HELPERS ───────────────────────────────────────────────────────────── */
 const fmt = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });

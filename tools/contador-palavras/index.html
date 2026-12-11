@@ -3,8 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Contador de Palavras | UtiliWeb</title>
-<meta name="description" content="Conte palavras e caracteres em tempo real online.">
+<title>Contador de Palavras Online Grátis — Contar Palavras | UtiliWeb</title>
+<meta name="description" content="Contador de palavras online e grátis: conte palavras, caracteres com e sem espaços e tempo de leitura em tempo real, só colar ou digitar o texto.">
+<link rel="canonical" href="https://utiliweb.vercel.app/tools/contador-palavras/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Contador de Palavras Online Grátis — Contar Palavras | UtiliWeb">
+<meta property="og:description" content="Contador de palavras online e grátis: conte palavras, caracteres com e sem espaços e tempo de leitura em tempo real, só colar ou digitar o texto.">
+<meta property="og:url" content="https://utiliweb.vercel.app/tools/contador-palavras/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Contador de Palavras Online Grátis — Contar Palavras | UtiliWeb">
+<meta name="twitter:description" content="Contador de palavras online e grátis: conte palavras, caracteres com e sem espaços e tempo de leitura em tempo real, só colar ou digitar o texto.">
+
 <meta name="keywords" content="contador de palavras, contador de texto, utiliweb">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -320,6 +331,17 @@ h2{
 }
 
 </style>
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo da ferramenta */
+body{flex-direction:column;align-items:center}
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 <body>
 
@@ -331,7 +353,7 @@ h2{
 
 <div class="eyebrow">Ferramenta UtiliWeb</div>
 
-<h1>Contador de Palavras</h1>
+<h1>Contador de Palavras Online</h1>
 <p class="subtitle">Contagem em tempo real, conforme você digita ou cola o texto.</p>
 
 <textarea id="text" placeholder="Digite ou cole seu texto aqui..." aria-label="Texto para contagem"></textarea>
@@ -376,6 +398,23 @@ h2{
 
 <div class="toast" id="toast"></div>
 
+
+<section class="uw-seo" aria-label="Sobre esta ferramenta">
+<h2>Contar palavras e caracteres em tempo real</h2>
+<p>Este contador de palavras mostra, enquanto você digita ou cola o texto, o total de <strong>palavras</strong>, de <strong>caracteres com espaços</strong>, de <strong>caracteres sem espaços</strong> e uma estimativa do <strong>tempo de leitura</strong>. Não precisa clicar em nada: a contagem é automática.</p>
+<h3>Como usar</h3>
+<ol>
+<li>Cole ou digite o texto na caixa da ferramenta.</li>
+<li>Veja os números atualizarem na hora, conforme você escreve ou apaga.</li>
+<li>Use os botões para copiar o texto ou limpar a caixa e começar outra contagem.</li>
+</ol>
+<h3>Para que serve um contador de palavras?</h3>
+<p>Ele é útil para redações e trabalhos com limite de palavras, artigos e posts com tamanho ideal, resumos, legendas, descrições de produtos e qualquer texto que precise caber num espaço certo. A contagem de caracteres sem espaços é a medida que muitos editores e plataformas usam, e o tempo de leitura ajuda a saber se o texto está longo demais para o leitor.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>Como as palavras são contadas?</strong> Cada sequência de letras separada por espaço conta como uma palavra, do mesmo jeito que os editores de texto mais comuns fazem.</p>
+<p><strong>Meu texto fica salvo?</strong> A contagem acontece no seu navegador, enquanto você digita. Ao fechar ou recarregar a página, o texto some — copie o que quiser guardar.</p>
+<p><strong>Qual é o tempo médio de leitura?</strong> A estimativa usa cerca de 200 palavras por minuto, ritmo comum de leitura silenciosa de um adulto.</p>
+</section>
 <script>
 
 const text = document.getElementById("text");

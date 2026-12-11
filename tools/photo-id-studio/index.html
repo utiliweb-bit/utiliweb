@@ -3,7 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Photo ID Studio</title>
+    <title>Photo ID Studio — Foto para Documento Online Grátis | UtiliWeb</title>
+<meta name="description" content="Faça sua foto para documento online e grátis: foto 3x4, CNH e My Number Card do Japão, com recorte guiado e download. Photo identification picture maker.">
+<link rel="canonical" href="https://utiliweb.vercel.app/tools/photo-id-studio/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Photo ID Studio — Foto para Documento Online Grátis | UtiliWeb">
+<meta property="og:description" content="Faça sua foto para documento online e grátis: foto 3x4, CNH e My Number Card do Japão, com recorte guiado e download. Photo identification picture maker.">
+<meta property="og:url" content="https://utiliweb.vercel.app/tools/photo-id-studio/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Photo ID Studio — Foto para Documento Online Grátis | UtiliWeb">
+<meta name="twitter:description" content="Faça sua foto para documento online e grátis: foto 3x4, CNH e My Number Card do Japão, com recorte guiado e download. Photo identification picture maker.">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
@@ -129,6 +141,17 @@
         @media(min-width:700px){#vf-wrap{min-height:0;flex:1}#main{height:100vh}}
         input[type="file"]{display:none}
     </style>
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo da ferramenta */
+body{flex-direction:column;align-items:center}
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
 </head>
 <body>
     <div id="shell">
@@ -140,7 +163,7 @@
                     <circle cx="14" cy="13" r="3.5" stroke="#7eb4ff" stroke-width="1.5"/>
                     <line x1="11" y1="20" x2="17" y2="20" stroke="#7eb4ff" stroke-width="1.5" stroke-linecap="round"/>
                 </svg>
-                <div id="logo-text"><strong>Photo ID Studio</strong><span>Fotos para documentos</span></div>
+                <div id="logo-text"><h1 style="font-size:15px;font-weight:600;letter-spacing:-.3px">Photo ID Studio — Foto para Documento</h1><span>Fotos para documentos</span></div>
                 <span class="badge-free">Grátis</span>
             </div>
             <div id="fmt-list">
@@ -288,7 +311,31 @@
     <input type="file" id="fileInput" accept="image/*">
     <input type="file" id="nativeCamInput" accept="image/*" capture="user">
 
-    <script>
+    
+<section class="uw-seo" aria-label="Sobre esta ferramenta">
+<h2>Foto para documento online, direto do celular</h2>
+<p>O Photo ID Studio ajuda você a tirar e recortar a foto de documento em casa, sem ir a um estúdio: foto <strong>3×4</strong>, foto para <strong>CNH</strong> e foto para o <strong>My Number Card</strong> do Japão (35 × 45 mm), com guia de enquadramento na tela e download da imagem pronta.</p>
+<h3>Como usar</h3>
+<ol>
+<li>Escolha o formato do documento (3×4, CNH ou My Number Card).</li>
+<li>Tire a foto com a câmera ou envie uma foto que você já tenha, de preferência com fundo claro e o rosto bem iluminado.</li>
+<li>Ajuste o recorte seguindo o guia, para o rosto ficar na posição e no tamanho certos.</li>
+<li>Baixe a foto pronta e use no documento ou imprima em papel fotográfico.</li>
+</ol>
+<h3>Dicas para a foto ser aceita</h3>
+<ul>
+<li>Use fundo branco ou bem claro, sem sombras atrás da cabeça.</li>
+<li>Olhe direto para a câmera, com expressão neutra e boca fechada.</li>
+<li>Evite óculos de sol, boné, chapéu e acessórios que cubram o rosto.</li>
+<li>Confira as regras do órgão que vai receber a foto: cada documento pode ter exigências próprias de tamanho, fundo e prazo de validade da foto.</li>
+</ul>
+<h3 lang="en">Photo identification picture maker</h3>
+<p lang="en">Need a photo identification picture? This free online tool helps you take and crop an ID photo at home — 3×4 cm format, Brazilian driver's license (CNH) and Japan's My Number Card (35 × 45 mm) — with an on-screen framing guide and instant download. Choose the format, take or upload a photo against a plain light background, adjust the crop, and download your ID picture ready to print or submit. Always check the official requirements of the agency issuing your document.</p>
+<h3>Perguntas frequentes</h3>
+<p><strong>A foto fica salva em algum servidor?</strong> O recorte é feito no seu próprio aparelho, no navegador. Mesmo assim, trate a foto de documento como dado pessoal e não a compartilhe sem necessidade.</p>
+<p><strong>Posso imprimir em casa?</strong> Pode, em papel fotográfico, respeitando o tamanho do formato escolhido. Para documentos oficiais, confirme antes se a impressão caseira é aceita.</p>
+</section>
+<script>
         const FORMATS = {
             '3x4': {name:'Foto 3×4',dim:'3 × 4 cm',ratio:3/4,bg:'#ffffff'},
             'passport_br':{name:'Passaporte BR',dim:'5 × 7 cm',ratio:5/7,bg:'#ffffff'},
