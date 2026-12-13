@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Remover Linhas Duplicadas Online Grátis | UtiliWeb</title>
+<meta name="description" content="Remova linhas duplicadas de uma lista online e grátis: cole o texto, apague as repetições mantendo a ordem e copie a lista limpa na hora.">
+<link rel="canonical" href="https://utiliweb.vercel.app/tools/remover-linhas-duplicadas/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Remover Linhas Duplicadas Online Grátis | UtiliWeb">
+<meta property="og:description" content="Remova linhas duplicadas de uma lista online e grátis: cole o texto, apague as repetições mantendo a ordem e copie a lista limpa na hora.">
+<meta property="og:url" content="https://utiliweb.vercel.app/tools/remover-linhas-duplicadas/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Remover Linhas Duplicadas Online Grátis | UtiliWeb">
+<meta name="twitter:description" content="Remova linhas duplicadas de uma lista online e grátis: cole o texto, apague as repetições mantendo a ordem e copie a lista limpa na hora.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="UtiliWeb">
+<!-- Twitter Cards -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+/* ─── RESET & BASE ─────────────────────────────────────────────────────────── */
+*, *::before, *::after {
+  margin: 0; padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+:root {
+  --brand:        #0ea5e9;
+  --brand-dark:   #0284c7;
+  --brand-light:  #e0f2fe;
+  --brand-xlight: #f0f9ff;
+  --success:      #10b981;
+  --text-primary: #0f172a;
+  --text-secondary:#475569;
+  --text-muted:   #94a3b8;
+  --border:       #e2e8f0;
+  --surface:      #ffffff;
+  --surface-alt:  #f8fafc;
+  --shadow-sm:    0 1px 3px rgba(0,0,0,.08);
+  --shadow-md:    0 4px 16px rgba(0,0,0,.08);
+  --shadow-lg:    0 20px 60px rgba(0,0,0,.14);
+  --radius-sm:    8px;
+  --radius-md:    12px;
+  --radius-lg:    20px;
+  --transition:   .18s ease;
+}
+
+html, body {
+  width: 100%; min-height: 100vh;
+  font-family: 'Inter', -apple-system, sans-serif;
+  background: linear-gradient(135deg, #0c4a6e 0%, #075985 40%, #0ea5e9 100%);
+  display: flex; justify-content: center; align-items: flex-start;
+  padding: 24px 16px;
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+/* ─── WRAPPER ──────────────────────────────────────────────────────────────── */
+.wrapper {
+  width: 100%; max-width: 1100px;
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  display: flex; flex-direction: column;
+  overflow: hidden;
+}
+
+/* ─── HEADER ───────────────────────────────────────────────────────────────── */
+.header-bar {
+  padding: 24px 32px;
+  border-bottom: 1px solid var(--border);
+  display: flex; justify-content: space-between; align-items: center;
+}
+
+.back-link {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 13px; font-weight: 600;
+  color: var(--brand-dark); text-decoration: none;
+}
+
+.brand-badge {
+  background: var(--brand-light); color: var(--brand-dark);
+  font-size: 11px; font-weight: 700; padding: 4px 10px;
+  border-radius: 100px; text-transform: uppercase;
+}
+
+/* ─── MAIN ─────────────────────────────────────────────────────────────────── */
+.main-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+}
+
+.panel { padding: 32px; }
+.panel-left { border-right: 1px solid var(--border); }
+.panel-right { background: var(--surface-alt); }
+
+.panel-title {
+  font-size: 14px; font-weight: 700; color: var(--text-secondary);
+  text-transform: uppercase; letter-spacing: .05em;
+  margin-bottom: 20px; display: flex; align-items: center; gap: 8px;
+}
+
+/* ─── TOOLBAR ─────────────────────────────────────────────────────────────── */
+.options-group {
+  margin-bottom: 24px;
+}
+
+.options-label {
+  display: block; font-size: 12px; font-weight: 700;
+  color: var(--text-muted); margin-bottom: 12px;
+}
+
+.toggle-grid {
+  display: grid; grid-template-columns: 1fr; gap: 8px;
+}
+
+.toggle-item {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 14px; background: var(--surface-alt);
+  border-radius: var(--radius-sm); border: 1.5px solid var(--border);
+  cursor: pointer; transition: all var(--transition);
+}
+
+.toggle-item:hover { border-color: var(--brand); }
+.toggle-item.active {
+  background: var(--brand-xlight); border-color: var(--brand);
+}
+
+.toggle-checkbox {
+  width: 18px; height: 18px; border-radius: 4px;
+  border: 2px solid var(--border); display: flex;
+  align-items: center; justify-content: center;
+  transition: all var(--transition); background: #fff;
+}
+
+.active .toggle-checkbox {
+  background: var(--brand); border-color: var(--brand);
+}
+
+.active .toggle-checkbox::after {
+  content: ''; width: 6px; height: 10px;
+  border: solid white; border-width: 0 2.5px 2.5px 0;
+  transform: rotate(45deg); margin-bottom: 2px;
+}
+
+.toggle-text { font-size: 13px; font-weight: 600; color: var(--text-secondary); }
+.active .toggle-text { color: var(--brand-dark); }
+
+/* ─── EDITORS ──────────────────────────────────────────────────────────────── */
+.editor-container { position: relative; height: 340px; }
+
+textarea {
+  width: 100%; height: 100%; padding: 16px;
+  border-radius: var(--radius-md); border: 2px solid var(--border);
+  font-size: 14px; line-height: 1.6; resize: none;
+  transition: all var(--transition);
+}
+
+textarea:focus { outline: none; border-color: var(--brand); box-shadow: 0 0 0 4px var(--brand-light); }
+
+.output-box {
+  width: 100%; height: 100%; padding: 16px;
+  border-radius: var(--radius-md); border: 2px solid var(--border);
+  background: #fff; font-size: 14px; line-height: 1.6;
+  overflow-y: auto; white-space: pre-wrap; word-break: break-word;
+}
+
+/* ─── STATS ────────────────────────────────────────────────────────────────── */
+.stats-row {
+  display: flex; justify-content: space-between; margin-top: 12px;
+}
+
+.stat-box { font-size: 11px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; }
+.stat-box span { color: var(--text-secondary); }
+
+/* ─── ACTIONS ──────────────────────────────────────────────────────────────── */
+.actions { display: flex; gap: 12px; margin-top: 24px; }
+
+.btn {
+  flex: 1; padding: 12px; border-radius: var(--radius-md);
+  font-size: 14px; font-weight: 700; cursor: pointer;
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  transition: all var(--transition); border: none;
+}
+
+.btn-primary { background: var(--brand); color: #fff; box-shadow: 0 4px 12px rgba(14,165,233,0.2); }
+.btn-primary:hover { background: var(--brand-dark); transform: translateY(-1px); }
+
+.btn-secondary { background: #fff; color: var(--text-secondary); border: 1.5px solid var(--border); }
+.btn-secondary:hover { border-color: var(--brand); color: var(--brand); }
+
+/* ─── TOAST ────────────────────────────────────────────────────────────────── */
+.toast-wrap { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); z-index: 1000; }
+.toast {
+  padding: 10px 20px; background: var(--text-primary); color: #fff;
+  border-radius: 100px; font-size: 13px; font-weight: 600;
+  box-shadow: var(--shadow-lg); opacity: 0; transform: translateY(10px);
+  transition: all .2s ease; pointer-events: none;
+}
+.toast.visible { opacity: 1; transform: translateY(0); }
+
+/* ─── RESPONSIVE ───────────────────────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .main-grid { grid-template-columns: 1fr; }
+  .panel-left { border-right: none; border-bottom: 1px solid var(--border); }
+}
+
+@media (max-width: 520px) {
+  html, body { padding: 0; }
+  .wrapper { border-radius: 0; border: none; }
+  .header-bar { padding: 20px 16px; flex-direction: column; gap: 12px; align-items: flex-start; }
+  .panel { padding: 24px 16px; }
+  .editor-container { height: 260px; }
+  .actions { flex-direction: column; }
+}
+</style>
+<style>
+/* UtiliWeb SEO: texto explicativo abaixo da ferramenta */
+body{flex-direction:column;align-items:center}
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;box-sizing:border-box}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:0 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+  
+  <header class="header-bar">
+    <a href="../../index.html" class="back-link">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+      Voltar
+    </a>
+    <h1 style="font-size: 20px; font-weight: 800; letter-spacing: -0.5px">Remover Linhas Duplicadas</h1>
+    <div class="brand-badge">UtiliWeb</div>
+  </header>
+
+  <main class="main-grid">
+    
+    <!-- INPUT PANEL -->
+    <div class="panel panel-left">
+      <div class="panel-title">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+        Entrada de Texto
+      </div>
+
+      <div class="options-group">
+        <span class="options-label">Como comparar as linhas</span>
+        <div class="toggle-grid">
+          <div class="toggle-item active" id="optTrim">
+            <div class="toggle-checkbox"></div>
+            <span class="toggle-text">Ignorar espaços nas pontas</span>
+          </div>
+          <div class="toggle-item" id="optCase">
+            <div class="toggle-checkbox"></div>
+            <span class="toggle-text">Ignorar maiúsculas e minúsculas</span>
+          </div>
+          <div class="toggle-item" id="optEmpty">
+            <div class="toggle-checkbox"></div>
+            <span class="toggle-text">Remover linhas vazias</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="editor-container">
+        <textarea id="inputArea" placeholder="Cole aqui sua lista, uma linha por item. As linhas repetidas serão removidas..."></textarea>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat-box">Original: <span id="statIn">0</span> linhas</div>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-secondary" id="btnReset">Resetar</button>
+        <button class="btn btn-secondary" id="btnExample">Exemplo</button>
+      </div>
+    </div>
+
+    <!-- OUTPUT PANEL -->
+    <div class="panel panel-right">
+      <div class="panel-title">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        Lista sem Repetições
+      </div>
+
+      
+
+      <div class="editor-container">
+        <div class="output-box" id="outputArea">O resultado aparecerá aqui...</div>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat-box">Limpo: <span id="statOut">0</span> linhas</div>
+        <div class="stat-box" style="color: var(--success)">Removidas: <span id="statDiff">0</span></div>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-primary" id="btnCopy">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          Copiar Lista Limpa
+        </button>
+      </div>
+    </div>
+
+  </main>
+
+</div>
+
+<div class="toast-wrap">
+  <div class="toast" id="toast">Copiado com sucesso!</div>
+</div>
+
+
+<section class="uw-seo" aria-label="Sobre esta ferramenta">
+<h2>Como remover linhas duplicadas de uma lista</h2>
+<p>Listas de nomes, e-mails, produtos ou códigos costumam acumular linhas repetidas quando são juntadas de várias fontes. Esta ferramenta apaga as duplicadas e mantém a primeira ocorrência de cada linha, na mesma ordem da lista original.</p>
+<h3>Como usar</h3>
+<ol>
+<li>Cole a lista na área de entrada, com um item por linha.</li>
+<li>Se quiser, marque <strong>ignorar espaços nas pontas</strong>, <strong>ignorar maiúsculas e minúsculas</strong> ou <strong>remover linhas vazias</strong>.</li>
+<li>Confira quantas linhas foram removidas e clique em <strong>Copiar Lista Limpa</strong>.</li>
+</ol>
+<h3>Perguntas frequentes</h3>
+<p><strong>A ordem da lista muda?</strong> Não. A ferramenta mantém a ordem original e conserva a primeira vez que cada linha aparece.</p>
+<p><strong>"Ana" e "ana" contam como duplicadas?</strong> Só se a opção de ignorar maiúsculas e minúsculas estiver marcada.</p>
+<p><strong>Meu texto é enviado para algum servidor?</strong> Não: a limpeza acontece no seu navegador.</p>
+</section>
+<script>
+const state = { trim: true, case: false, empty: false };
+const inputArea = document.getElementById("inputArea");
+const outputArea = document.getElementById("outputArea");
+function process() {
+  const raw = inputArea.value;
+  if (!raw) { outputArea.textContent = "O resultado aparecerá aqui..."; updateStats(0,0); return; }
+  const lines = raw.split(/?
+/);
+  const seen = new Set(); const out = [];
+  for (const line of lines) {
+    if (state.empty && line.trim() === "") continue;
+    let key = state.trim ? line.trim() : line;
+    if (state.case) key = key.toLocaleLowerCase("pt-BR");
+    if (seen.has(key)) continue;
+    seen.add(key); out.push(state.trim ? line.trim() : line);
+  }
+  outputArea.textContent = out.join("
+");
+  updateStats(lines.length, out.length);
+}
+function updateStats(inn, out) {
+  document.getElementById("statIn").textContent = inn;
+  document.getElementById("statOut").textContent = out;
+  document.getElementById("statDiff").textContent = Math.max(0, inn - out);
+}
+function showToast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.className = "toast visible";
+  setTimeout(() => t.className = "toast", 2000);
+}
+inputArea.addEventListener("input", process);
+document.querySelectorAll('.toggle-item').forEach(item => {
+  item.addEventListener('click', () => {
+    const id = item.id.replace('opt','').toLowerCase();
+    state[id] = !state[id]; item.classList.toggle('active'); process();
+  });
+});
+document.getElementById("btnReset").addEventListener("click", () => { inputArea.value=""; process(); showToast("Resetado!"); });
+document.getElementById("btnExample").addEventListener("click", () => {
+  inputArea.value = "maçã
+banana
+maçã
+laranja
+banana
+uva";
+  process();
+});
+document.getElementById("btnCopy").addEventListener("click", async () => {
+  const text = outputArea.textContent;
+  if (!text || text === "O resultado aparecerá aqui...") return;
+  try { await navigator.clipboard.writeText(text); showToast("Copiado com sucesso!"); }
+  catch (e) { showToast("Erro ao copiar"); }
+});
+process();
+</script>
+
+</body>
+</html>
