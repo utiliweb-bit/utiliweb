@@ -535,20 +535,20 @@ footer{
    ============================================================ */
 /* [japonês exibido, romaji, português, fala em kana (opcional, p/ kanji ambíguo)] */
 const frases = [
-    ["警察を呼んでください", "Keisatsu o yonde kudasai", "Chame a polícia"],
-    ["救急車を呼んでください", "Kyūkyūsha o yonde kudasai", "Chame uma ambulância"],
+    ["警察を呼んでください", "Keisatsu o yonde kudasai", "Chame a polícia", "けいさつおよんでください"],
+    ["救急車を呼んでください", "Kyūkyūsha o yonde kudasai", "Chame uma ambulância", "きゅうきゅうしゃおよんでください"],
     ["火事です", "Kaji desu", "É um incêndio"],
     ["助けてください", "Tasukete kudasai", "Preciso de ajuda"],
     ["日本語が話せません", "Nihongo ga hanasemasen", "Não falo japonês"],
     ["ゆっくり話してください", "Yukkuri hanashite kudasai", "Fale devagar"],
-    ["住所はここです", "Jūsho wa koko desu", "O endereço é aqui"],
+    ["住所はここです", "Jūsho wa koko desu", "O endereço é aqui", "じゅうしょわここです"],
     ["通訳が必要です", "Tsūyaku ga hitsuyō desu", "Preciso de intérprete"],
     ["ポルトガル語の通訳が必要です", "Porutogarugo no tsūyaku ga hitsuyō desu", "Preciso de um intérprete em português"],
-    ["怪我をしています", "Kega o shiteimasu", "Estou machucado"],
+    ["怪我をしています", "Kega o shiteimasu", "Estou machucado", "けがおしています"],
     ["病院に行きたいです", "Byōin ni ikitai desu", "Quero ir ao hospital","びょういんにいきたいです"],
-    ["最寄りの病院はどこですか", "Moyori no byōin wa doko desu ka", "Qual é o hospital mais próximo?","もよりのびょういんはどこですか"],
+    ["最寄りの病院はどこですか", "Moyori no byōin wa doko desu ka", "Qual é o hospital mais próximo?", "もよりのびょういんわどこですか"],
     ["道に迷いました", "Michi ni mayoimashita", "Estou perdido(a)","みちにまよいました"],
-    ["携帯の翻訳アプリを使ってもいいですか", "Keitai no hon'yaku apuri o tsukattemo ii desu ka", "Posso usar o tradutor do celular?"],
+    ["携帯の翻訳アプリを使ってもいいですか", "Keitai no hon'yaku apuri o tsukattemo ii desu ka", "Posso usar o tradutor do celular?", "けいたいのほんやくアプリおつかってもいいですか"],
 ];
 
 let favoritos = [];
@@ -1041,7 +1041,7 @@ function trocarVoz(nome){
 }
 
 function testarVoz(){
-    ouvir("こんにちは。緊急の場合は百十番または百十九番に電話してください。");
+    ouvir("こんにちわ。きんきゅうのばあいわひゃくとおばん、またわひゃくじゅうきゅうばんにでんわしてください。");
 }
 
 function pararVoz(){
