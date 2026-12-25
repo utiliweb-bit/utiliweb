@@ -533,6 +533,7 @@ footer{
 /* ============================================================
    FRASES
    ============================================================ */
+/* [japonês exibido, romaji, português, fala em kana (opcional, p/ kanji ambíguo)] */
 const frases = [
     ["警察を呼んでください", "Keisatsu o yonde kudasai", "Chame a polícia"],
     ["救急車を呼んでください", "Kyūkyūsha o yonde kudasai", "Chame uma ambulância"],
@@ -544,9 +545,9 @@ const frases = [
     ["通訳が必要です", "Tsūyaku ga hitsuyō desu", "Preciso de intérprete"],
     ["ポルトガル語の通訳が必要です", "Porutogarugo no tsūyaku ga hitsuyō desu", "Preciso de um intérprete em português"],
     ["怪我をしています", "Kega o shiteimasu", "Estou machucado"],
-    ["病院に行きたいです", "Byōin ni ikitai desu", "Quero ir ao hospital"],
-    ["最寄りの病院はどこですか", "Moyori no byōin wa doko desu ka", "Qual é o hospital mais próximo?"],
-    ["道に迷いました", "Michi ni mayoimashita", "Estou perdido(a)"],
+    ["病院に行きたいです", "Byōin ni ikitai desu", "Quero ir ao hospital","びょういんにいきたいです"],
+    ["最寄りの病院はどこですか", "Moyori no byōin wa doko desu ka", "Qual é o hospital mais próximo?","もよりのびょういんはどこですか"],
+    ["道に迷いました", "Michi ni mayoimashita", "Estou perdido(a)","みちにまよいました"],
     ["携帯の翻訳アプリを使ってもいいですか", "Keitai no hon'yaku apuri o tsukattemo ii desu ka", "Posso usar o tradutor do celular?"],
 ];
 
@@ -1094,7 +1095,7 @@ function cardFrase(f, i, destacado){
             <div class="romaji">${f[1]}</div>
             <div class="frase-actions">
                 <button class="btn-mini destaque" onclick="mostrarTela(${i})" type="button">🖥️ Mostrar</button>
-                <button class="btn-mini" onclick="ouvir('${f[0].replace(/'/g,"\\'")}');" type="button">🔊 Ouvir</button>
+                <button class="btn-mini" onclick="ouvir('${(f[3]||f[0]).replace(/'/g,"\\'")}');" type="button">🔊 Ouvir</button>
                 <button class="btn-mini" onclick="copiarFrase('${f[1].replace(/'/g,"\\'")}');" type="button">📋 Copiar</button>
             </div>
         </div>`;

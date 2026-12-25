@@ -282,6 +282,7 @@
 </div>
 
 <script>
+/* items: [japonês exibido, romaji, português, fala em kana (opcional, p/ kanji ambíguo)] */
 const CATS = [
  {id:"greet",icon:"👋",pt:"Saudações e Cortesias",desc:"Saudações, agradecimentos e despedidas do dia a dia.",items:[
    ["おはようございます","Ohayō gozaimasu","Bom dia"],
@@ -309,7 +310,7 @@ const CATS = [
    ["両替できますか?","Ryōgae dekimasu ka?","Posso trocar dinheiro?"],
    ["免税店はどこですか?","Menzeiten wa doko desu ka?","Onde fica a loja duty-free?"],
    ["乗り換えはどこですか?","Norikae wa doko desu ka?","Onde faço a conexão?"],
-   ["このゲートは何番ですか?","Kono gēto wa nanban desu ka?","Qual é o número deste portão?"],
+   ["このゲートは何番ですか?","Kono gēto wa nanban desu ka?","Qual é o número deste portão?","このゲートはなんばんですか"],
    ["荷物が出てきません","Nimotsu ga dete kimasen","Minha bagagem não apareceu"],
    ["スーツケースが壊れています","Sūtsukēsu ga kowarete imasu","Minha mala está danificada"],
    ["Wi-Fiはどこで借りられますか?","Wifai wa doko de karirare masu ka?","Onde posso alugar Wi-Fi?"]
@@ -318,37 +319,37 @@ const CATS = [
    ["チェックインをお願いします","Chekkuin o onegaishimasu","Gostaria de fazer check-in"],
    ["予約しています","Yoyaku shite imasu","Tenho uma reserva"],
    ["名前は田中です","Namae wa Tanaka desu","Meu nome é Tanaka (substitua pelo seu)"],
-   ["何時にチェックアウトですか?","Nanji ni chekkuauto desu ka?","A que horas é o check-out?"],
+   ["何時にチェックアウトですか?","Nanji ni chekkuauto desu ka?","A que horas é o check-out?","なんじにチェックアウトですか"],
    ["部屋を変えてもらえますか?","Heya o kaete moraemasu ka?","Posso trocar de quarto?"],
    ["Wi-Fiのパスワードは何ですか?","Wifai no pasuwādo wa nan desu ka?","Qual é a senha do Wi-Fi?"],
    ["朝食は何時からですか?","Chōshoku wa nanji kara desu ka?","A partir de que horas é o café da manhã?"],
-   ["タオルをもう一枚ください","Taoru o mō ichimai kudasai","Mais uma toalha, por favor"],
+   ["タオルをもう一枚ください","Taoru o mō ichimai kudasai","Mais uma toalha, por favor","タオルをもういちまいください"],
    ["荷物を預けられますか?","Nimotsu o azukeraremasu ka?","Posso deixar minha bagagem aqui?"],
    ["エアコンの使い方を教えてください","Eakon no tsukaikata o oshiete kudasai","Pode me explicar como usar o ar-condicionado?"],
    ["鍵をなくしました","Kagi o nakushimashita","Perdi a chave do quarto"],
-   ["もう一泊できますか?","Mō ippaku dekimasu ka?","Posso ficar mais uma noite?"]
+   ["もう一泊できますか?","Mō ippaku dekimasu ka?","Posso ficar mais uma noite?","もういっぱくできますか"]
  ]},
  {id:"directions",icon:"🧭",pt:"Pedindo Direções",desc:"Como pedir e entender direções na rua.",items:[
    ["すみません、駅はどこですか?","Sumimasen, eki wa doko desu ka?","Com licença, onde fica a estação?"],
    ["ここはどこですか?","Koko wa doko desu ka?","Onde estamos agora?"],
-   ["近くにコンビニはありますか?","Chikaku ni konbini wa arimasu ka?","Tem uma loja de conveniência perto daqui?"],
-   ["まっすぐ行ってください","Massugu itte kudasai","Siga em frente, por favor"],
+   ["近くにコンビニはありますか?","Chikaku ni konbini wa arimasu ka?","Tem uma loja de conveniência perto daqui?","ちかくにコンビニはありますか"],
+   ["まっすぐ行ってください","Massugu itte kudasai","Siga em frente, por favor","まっすぐいってください"],
    ["右に曲がってください","Migi ni magatte kudasai","Vire à direita, por favor"],
    ["左に曲がってください","Hidari ni magatte kudasai","Vire à esquerda, por favor"],
    ["どのくらいかかりますか?","Dono kurai kakarimasu ka?","Quanto tempo leva?"],
-   ["歩いて行けますか?","Aruite ikemasu ka?","Posso ir caminhando?"],
+   ["歩いて行けますか?","Aruite ikemasu ka?","Posso ir caminhando?","あるいていけますか"],
    ["地図を描いてもらえますか?","Chizu o kaite moraemasu ka?","Pode desenhar um mapa para mim?"],
    ["ここに案内してもらえますか?","Koko ni annai shite moraemasu ka?","Pode me levar até aqui?"],
-   ["道に迷いました","Michi ni mayoimashita","Estou perdido(a)"],
+   ["道に迷いました","Michi ni mayoimashita","Estou perdido(a)","みちにまよいました"],
    ["トイレはどこですか?","Toire wa doko desu ka?","Onde fica o banheiro?"]
  ]},
  {id:"transport",icon:"🚆",pt:"Transporte",desc:"Trem, metrô, ônibus e táxi.",items:[
-   ["一番近い駅はどこですか?","Ichiban chikai eki wa doko desu ka?","Qual é a estação mais próxima?"],
-   ["この電車は新宿に行きますか?","Kono densha wa Shinjuku ni ikimasu ka?","Este trem vai para Shinjuku?"],
+   ["一番近い駅はどこですか?","Ichiban chikai eki wa doko desu ka?","Qual é a estação mais próxima?","いちばんちかいえきはどこですか"],
+   ["この電車は新宿に行きますか?","Kono densha wa Shinjuku ni ikimasu ka?","Este trem vai para Shinjuku?","このでんしゃはしんじゅくにいきますか"],
    ["次の電車は何時ですか?","Tsugi no densha wa nanji desu ka?","A que horas é o próximo trem?"],
    ["切符はどこで買えますか?","Kippu wa doko de kaemasu ka?","Onde posso comprar a passagem?"],
-   ["何番線ですか?","Nanbansen desu ka?","Qual é a plataforma?"],
-   ["この席は空いていますか?","Kono seki wa aite imasu ka?","Este assento está livre?"],
+   ["何番線ですか?","Nanbansen desu ka?","Qual é a plataforma?","なんばんせんですか"],
+   ["この席は空いていますか?","Kono seki wa aite imasu ka?","Este assento está livre?","このせきはあいていますか"],
    ["タクシーを呼んでください","Takushī o yonde kudasai","Chame um táxi, por favor"],
    ["ここまでお願いします","Koko made onegaishimasu","Até aqui, por favor (mostrando endereço)"],
    ["駅まで歩いてどのくらいですか?","Eki made aruite dono kurai desu ka?","Quanto tempo até a estação a pé?"],
@@ -360,29 +361,29 @@ const CATS = [
    ["メニューをお願いします","Menyū o onegaishimasu","O cardápio, por favor"],
    ["おすすめは何ですか?","Osusume wa nan desu ka?","Qual é a recomendação?"],
    ["これをお願いします","Kore o onegaishimasu","Isto, por favor"],
-   ["辛くしないでください","Karaku shinaide kudasai","Por favor, não deixe picante"],
+   ["辛くしないでください","Karaku shinaide kudasai","Por favor, não deixe picante","からくしないでください"],
    ["アレルギーがあります","Arerugī ga arimasu","Tenho alergia"],
    ["お水をください","Omizu o kudasai","Água, por favor"],
    ["お会計お願いします","Okaikei onegaishimasu","A conta, por favor"],
    ["とても美味しかったです","Totemo oishikatta desu","Estava muito gostoso"],
-   ["すみません、もう一杯お願いします","Sumimasen, mō ippai onegaishimasu","Com licença, mais um, por favor"],
+   ["すみません、もう一杯お願いします","Sumimasen, mō ippai onegaishimasu","Com licença, mais um, por favor","すみません、もういっぱいおねがいします"],
    ["持ち帰りできますか?","Mochikaeri dekimasu ka?","Posso levar para viagem?"],
    ["ベジタリアン料理はありますか?","Bejitarian ryōri wa arimasu ka?","Tem comida vegetariana?"],
-   ["量を少なくしてもらえますか?","Ryō o sukunaku shite moraemasu ka?","Pode servir uma porção menor?"],
+   ["量を少なくしてもらえますか?","Ryō o sukunaku shite moraemasu ka?","Pode servir uma porção menor?","りょうをすくなくしてもらえますか"],
    ["いただきます","Itadakimasu","Bom apetite (antes de comer)"],
    ["ごちそうさまでした","Gochisōsama deshita","Estava uma delícia, obrigado(a) (ao terminar)"]
  ]},
  {id:"shopping",icon:"🛍️",pt:"Compras",desc:"Preços, tamanhos, cores e formas de pagamento.",items:[
    ["これはいくらですか?","Kore wa ikura desu ka?","Quanto custa isto?"],
    ["試着できますか?","Shichaku dekimasu ka?","Posso experimentar?"],
-   ["他の色はありますか?","Hoka no iro wa arimasu ka?","Tem outra cor?"],
-   ["少し大きいサイズはありますか?","Sukoshi ōkii saizu wa arimasu ka?","Tem um tamanho um pouco maior?"],
-   ["もう少し安くなりますか?","Mō sukoshi yasuku narimasu ka?","Pode fazer um preço melhor?"],
+   ["他の色はありますか?","Hoka no iro wa arimasu ka?","Tem outra cor?","ほかのいろはありますか"],
+   ["少し大きいサイズはありますか?","Sukoshi ōkii saizu wa arimasu ka?","Tem um tamanho um pouco maior?","すこしおおきいサイズはありますか"],
+   ["もう少し安くなりますか?","Mō sukoshi yasuku narimasu ka?","Pode fazer um preço melhor?","もうすこしやすくなりますか"],
    ["これをください","Kore o kudasai","Vou levar este"],
    ["カードは使えますか?","Kādo wa tsukaemasu ka?","Aceita cartão?"],
    ["免税できますか?","Menzei dekimasu ka?","É possível isenção de imposto?"],
    ["袋をください","Fukuro o kudasai","Uma sacola, por favor"],
-   ["袋は要りません","Fukuro wa irimasen","Não preciso de sacola"],
+   ["袋は要りません","Fukuro wa irimasen","Não preciso de sacola","ふくろはいりません"],
    ["プレゼント用に包んでもらえますか?","Purezento yō ni tsutsunde moraemasu ka?","Pode embrulhar para presente?"],
    ["領収書をもらえますか?","Ryōshūsho o moraemasu ka?","Posso ter o recibo?"]
  ]},
@@ -391,23 +392,23 @@ const CATS = [
    ["救急車を呼んでください","Kyūkyūsha o yonde kudasai","Chame uma ambulância"],
    ["警察を呼んでください","Keisatsu o yonde kudasai","Chame a polícia"],
    ["具合が悪いです","Guai ga warui desu","Não estou me sentindo bem"],
-   ["頭が痛いです","Atama ga itai desu","Estou com dor de cabeça"],
-   ["お腹が痛いです","Onaka ga itai desu","Estou com dor de barriga"],
+   ["頭が痛いです","Atama ga itai desu","Estou com dor de cabeça","あたまがいたいです"],
+   ["お腹が痛いです","Onaka ga itai desu","Estou com dor de barriga","おなかがいたいです"],
    ["熱があります","Netsu ga arimasu","Estou com febre"],
    ["病院はどこですか?","Byōin wa doko desu ka?","Onde fica o hospital?"],
    ["薬局はどこですか?","Yakkyoku wa doko desu ka?","Onde fica a farmácia?"],
    ["パスポートをなくしました","Pasupōto o nakushimashita","Perdi meu passaporte"],
    ["盗まれました","Nusumaremashita","Fui roubado(a)"],
    ["日本語が話せません","Nihongo ga hanasemasen","Não falo japonês"],
-   ["英語を話せる人はいますか?","Eigo o hanaseru hito wa imasu ka?","Tem alguém que fale inglês?"]
+   ["英語を話せる人はいますか?","Eigo o hanaseru hito wa imasu ka?","Tem alguém que fale inglês?","えいごをはなせるひとはいますか"]
  ]},
  {id:"smalltalk",icon:"💬",pt:"Pequena Conversa",desc:"Falar sobre você, o Japão e fazer amizades.",items:[
    ["どこから来ましたか?","Doko kara kimashita ka?","De onde você é?"],
    ["ブラジルから来ました","Burajiru kara kimashita","Vim do Brasil"],
-   ["日本は初めてです","Nihon wa hajimete desu","É minha primeira vez no Japão"],
-   ["日本が大好きです","Nihon ga daisuki desu","Eu amo o Japão"],
-   ["お仕事は何をしていますか?","Oshigoto wa nani o shite imasu ka?","O que você faz / Em que trabalha?"],
-   ["何歳ですか?","Nansai desu ka?","Quantos anos você tem?"],
+   ["日本は初めてです","Nihon wa hajimete desu","É minha primeira vez no Japão","にほんははじめてです"],
+   ["日本が大好きです","Nihon ga daisuki desu","Eu amo o Japão","にほんがだいすきです"],
+   ["お仕事は何をしていますか?","Oshigoto wa nani o shite imasu ka?","O que você faz / Em que trabalha?","おしごとはなにをしていますか"],
+   ["何歳ですか?","Nansai desu ka?","Quantos anos você tem?","なんさいですか"],
    ["趣味は何ですか?","Shumi wa nan desu ka?","Qual é seu hobby?"],
    ["日本語を勉強しています","Nihongo o benkyō shite imasu","Estou estudando japonês"],
    ["またお会いできて嬉しいです","Mata oai dekite ureshii desu","Que bom te ver de novo"],
@@ -425,27 +426,27 @@ const CATS = [
    ["申し訳ございません","Mōshiwake gozaimasen","Sinto muito (formal)"],
    ["ご検討よろしくお願いします","Gokentō yoroshiku onegaishimasu","Por favor, considere com atenção"],
    ["締め切りはいつですか?","Shimekiri wa itsu desu ka?","Qual é o prazo final?"],
-   ["後ほどご連絡します","Nochihodo gorenraku shimasu","Entrarei em contato mais tarde"],
+   ["後ほどご連絡します","Nochihodo gorenraku shimasu","Entrarei em contato mais tarde","のちほどごれんらくします"],
    ["お疲れ様でした","Otsukaresama deshita","Bom trabalho hoje (ao terminar)"],
    ["出張で来ました","Shucchō de kimashita","Vim em viagem de negócios"]
  ]},
  {id:"phone",icon:"📱",pt:"Telefone e Internet",desc:"Telefone, internet, chip e carregador.",items:[
    ["電話番号を教えてもらえますか?","Denwa bangō o oshiete moraemasu ka?","Pode me dar seu número de telefone?"],
-   ["もう一度言ってもらえますか?","Mō ichido itte moraemasu ka?","Pode repetir, por favor?"],
+   ["もう一度言ってもらえますか?","Mō ichido itte moraemasu ka?","Pode repetir, por favor?","もういちどいってもらえますか"],
    ["ゆっくり話してもらえますか?","Yukkuri hanashite moraemasu ka?","Pode falar mais devagar?"],
    ["メールアドレスを教えてください","Mēru adoresu o oshiete kudasai","Me diga seu e-mail, por favor"],
    ["SIMカードはどこで買えますか?","SIM kādo wa doko de kaemasu ka?","Onde posso comprar um chip SIM?"],
    ["充電器を借りられますか?","Jūdenki o karirare masu ka?","Posso pegar um carregador?"],
    ["電波がありません","Denpa ga arimasen","Não tenho sinal"],
-   ["後でかけ直します","Atode kakenaoshimasu","Vou ligar de volta mais tarde"]
+   ["後でかけ直します","Atode kakenaoshimasu","Vou ligar de volta mais tarde","あとでかけなおします"]
  ]},
  {id:"numbers",icon:"🕒",pt:"Números e Despedidas",desc:"Horas, quantidades e despedidas do dia a dia.",items:[
-   ["今何時ですか?","Ima nanji desu ka?","Que horas são agora?"],
-   ["一つください","Hitotsu kudasai","Um, por favor"],
-   ["二つお願いします","Futatsu onegaishimasu","Dois, por favor"],
+   ["今何時ですか?","Ima nanji desu ka?","Que horas são agora?","いまなんじですか"],
+   ["一つください","Hitotsu kudasai","Um, por favor","ひとつください"],
+   ["二つお願いします","Futatsu onegaishimasu","Dois, por favor","ふたつおねがいします"],
    ["全部でいくらですか?","Zenbu de ikura desu ka?","Quanto é tudo junto?"],
-   ["今日は何日ですか?","Kyō wa nan nichi desu ka?","Que dia é hoje?"],
-   ["明日また来ます","Ashita mata kimasu","Vou voltar amanhã"],
+   ["今日は何日ですか?","Kyō wa nan nichi desu ka?","Que dia é hoje?","きょうはなんにちですか"],
+   ["明日また来ます","Ashita mata kimasu","Vou voltar amanhã","あしたまたきます"],
    ["楽しかったです","Tanoshikatta desu","Foi muito divertido"],
    ["お大事に","Odaiji ni","Cuide-se / Melhore"],
    ["気をつけて","Ki o tsukete","Tome cuidado"],
@@ -501,7 +502,7 @@ function playAllVisible(){
   state.playing = true;
   updatePlayAllButton();
   cards.forEach(card => {
-    const u = new SpeechSynthesisUtterance(card.dataset.jp);
+    const u = new SpeechSynthesisUtterance(card.dataset.speak || card.dataset.jp);
     u.lang = 'ja-JP';
     if(jaVoices.length) u.voice = jaVoices[0];
     u.rate = state.rate;
@@ -591,9 +592,9 @@ function renderSidebar(){
   sidebarEl.innerHTML = html;
 }
 
-function cardHtml(key, jp, romaji, pt, tag){
+function cardHtml(key, jp, romaji, pt, tag, spoken){
   const isFav = favorites.has(key);
-  return `<div class="card" data-key="${key}" data-jp="${escapeHtml(jp)}">
+  return `<div class="card" data-key="${key}" data-jp="${escapeHtml(jp)}" data-speak="${escapeHtml(spoken || jp)}">
     <button class="stamp-btn" aria-label="Ouvir em japonês" title="Ouvir">🔊</button>
     <div class="card-text">
       ${tag ? `<span class="cat-tag">${escapeHtml(tag)}</span>` : ""}
@@ -639,9 +640,9 @@ function render(){
     const q = norm(query);
     const results = [];
     CATS.forEach(cat=>{
-      cat.items.forEach(([jp, romaji, pt], idx)=>{
+      cat.items.forEach(([jp, romaji, pt, spoken], idx)=>{
         if(norm(jp).includes(q) || norm(romaji).includes(q) || norm(pt).includes(q)){
-          results.push({key:`${cat.id}-${idx}`, jp, romaji, pt, tag:cat.pt});
+          results.push({key:`${cat.id}-${idx}`, jp, romaji, pt, spoken, tag:cat.pt});
         }
       });
     });
@@ -652,7 +653,7 @@ function render(){
         <p>Nenhuma frase encontrada para “${escapeHtml(query)}”. Tente outro termo, em japonês, romaji ou português.</p>
       </div>`;
     } else {
-      results.forEach(r => html += cardHtml(r.key, r.jp, r.romaji, r.pt, r.tag));
+      results.forEach(r => html += cardHtml(r.key, r.jp, r.romaji, r.pt, r.tag, r.spoken));
     }
     contentEl.innerHTML = html;
     bindRowEvents();
@@ -662,9 +663,9 @@ function render(){
   if(state.view === 'fav'){
     const favList = [];
     CATS.forEach(cat=>{
-      cat.items.forEach(([jp, romaji, pt], idx)=>{
+      cat.items.forEach(([jp, romaji, pt, spoken], idx)=>{
         const key = `${cat.id}-${idx}`;
-        if(favorites.has(key)) favList.push({key, jp, romaji, pt, tag:cat.pt});
+        if(favorites.has(key)) favList.push({key, jp, romaji, pt, spoken, tag:cat.pt});
       });
     });
     let html = panelHeaderHtml('⭐', 'Favoritos', `${favList.length} frase(s) guardada(s)`, favList.length>0);
@@ -674,7 +675,7 @@ function render(){
         <p>Você ainda não marcou frases como favoritas. Toque na estrela ☆ de qualquer frase para guardá-la aqui.</p>
       </div>`;
     } else {
-      favList.forEach(r => html += cardHtml(r.key, r.jp, r.romaji, r.pt, r.tag));
+      favList.forEach(r => html += cardHtml(r.key, r.jp, r.romaji, r.pt, r.tag, r.spoken));
       html += `<div style="text-align:center;"><button class="clear-fav-btn" id="clearFavBtn">Limpar favoritos</button></div>`;
     }
     contentEl.innerHTML = html;
@@ -686,8 +687,8 @@ function render(){
 
   const cat = CATS.find(c=>c.id===state.view) || CATS[0];
   let html = panelHeaderHtml(cat.icon, cat.pt, cat.desc, cat.items.length>0);
-  cat.items.forEach(([jp, romaji, pt], idx)=>{
-    html += cardHtml(`${cat.id}-${idx}`, jp, romaji, pt, null);
+  cat.items.forEach(([jp, romaji, pt, spoken], idx)=>{
+    html += cardHtml(`${cat.id}-${idx}`, jp, romaji, pt, null, spoken);
   });
   html += `<p class="audio-hint">O áudio usa a voz japonesa do seu navegador (funciona melhor em Chrome, Edge ou Safari atualizados).</p>`;
   contentEl.innerHTML = html;
@@ -728,7 +729,7 @@ contentEl.addEventListener('click', (e)=>{
   const stampBtn = e.target.closest('.stamp-btn');
   if(stampBtn){
     const card = stampBtn.closest('.card');
-    speak(card.dataset.jp);
+    speak(card.dataset.speak || card.dataset.jp);
     stampBtn.classList.add('stamp-active');
     setTimeout(()=>stampBtn.classList.remove('stamp-active'), 260);
     return;
