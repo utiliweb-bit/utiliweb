@@ -10,15 +10,15 @@ urls = []
 urls.append(("/", "daily", "1.0"))
 
 # Páginas principais
-for page in ["about.html", "contact.html", "privacy.html"]:
-    if (ROOT / page).exists():
-        urls.append((f"/{page}", "monthly", "0.7"))
+for page in ["about", "contact", "privacy"]:
+    if (ROOT / f"{page}.html").exists():
+        urls.append((f"/{page}/", "monthly", "0.7"))
 
 # Ferramentas
 tools_dir = ROOT / "tools"
 if tools_dir.exists():
     for item in sorted(tools_dir.iterdir()):
-        if item.is_dir():
+        if item.is_dir() and item.name != "sequencia":  # duplicado de /jogos/sequencia/
             urls.append((f"/tools/{item.name}/", "weekly", "0.9"))
 
 # Jogos

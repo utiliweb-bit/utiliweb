@@ -1,7 +1,6 @@
 {
   "cleanUrls": true,
   "trailingSlash": true,
-
   "headers": [
     {
       "source": "/sitemap.xml",
@@ -51,7 +50,6 @@
       ]
     }
   ],
-
   "rewrites": [
     {
       "source": "/tools/:tool/",
@@ -60,6 +58,18 @@
     {
       "source": "/jogos/:game/",
       "destination": "/jogos/:game/index.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/tools/sequencia/",
+      "destination": "/jogos/sequencia/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/sequencia",
+      "destination": "/jogos/sequencia/",
+      "permanent": true
     }
   ]
 }
