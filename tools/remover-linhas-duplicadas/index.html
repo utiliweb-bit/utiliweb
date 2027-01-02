@@ -342,7 +342,8 @@ const outputArea = document.getElementById("outputArea");
 function process() {
   const raw = inputArea.value;
   if (!raw) { outputArea.textContent = "O resultado aparecerá aqui..."; updateStats(0,0); return; }
-  const lines = raw.split(/?
+  const lines = raw.split(/
+?
 /);
   const seen = new Set(); const out = [];
   for (const line of lines) {
@@ -392,5 +393,18 @@ document.getElementById("btnCopy").addEventListener("click", async () => {
 process();
 </script>
 
+<section class="uw-seo uw-expansao-2027"><h2>Exemplo: limpando uma lista de convidados</h2><p>Imagine juntar os nomes de três grupos de mensagens e obter esta lista: Ana Souza, Bruno Lima, ana souza, Carla Reis, Bruno Lima, Ana Souza (com um espaço sobrando no fim). Colando aqui com <em>ignorar maiúsculas e minúsculas</em> e <em>ignorar espaços nas pontas</em> marcados, o resultado fica só com Ana Souza, Bruno Lima e Carla Reis, nessa ordem. Sem as duas opções marcadas, “ana souza” e a versão com espaço seriam tratadas como pessoas diferentes e continuariam na lista.</p><h2>Dicas para não apagar o que importa</h2><ul><li><strong>Confira a contagem de removidas:</strong> se ela for muito maior do que o esperado, provavelmente alguma opção está juntando linhas que deveriam ficar separadas, como códigos que diferem só pela caixa das letras.</li><li><strong>Cuidado com listas em que repetir é proposital:</strong> num pedido de compra, “arroz” duas vezes pode significar dois pacotes; limpar duplicadas apagaria essa informação.</li><li><strong>Separe antes os itens colados:</strong> se a lista veio separada por vírgulas numa linha só, primeiro quebre em linhas com o <a href="/tools/separador-texto-virgulas/">separador de texto</a> e só depois remova as repetições.</li></ul><p>Depois de limpar, vale passar o resultado pelo <a href="/tools/contador-palavras/">contador de palavras</a> para conferir quantos itens restaram, ou ordenar os nomes no <a href="/tools/texto-maiusculas-minusculas/">conversor de maiúsculas e minúsculas</a> para padronizar a grafia antes de enviar a lista.</p></section>
+<footer style="max-width:980px;margin:24px auto 12px;padding:18px 16px;text-align:center;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:14px;color:#475569;border-top:1px solid #e2e8f0">
+<nav aria-label="Navegação do UtiliWeb">
+<a href="/" style="color:#2563eb;margin:0 10px">Início</a>
+<a href="/tools/" style="color:#2563eb;margin:0 10px">Ferramentas</a>
+<a href="/jogos/" style="color:#2563eb;margin:0 10px">Jogos</a>
+<a href="/guias/" style="color:#2563eb;margin:0 10px">Guias</a>
+<a href="/about/" style="color:#2563eb;margin:0 10px">Sobre</a>
+<a href="/contact/" style="color:#2563eb;margin:0 10px">Contato</a>
+<a href="/privacy/" style="color:#2563eb;margin:0 10px">Privacidade</a>
+</nav>
+<p style="margin:10px 0 0">UtiliWeb — ferramentas gratuitas para o dia a dia, sem cadastro.</p>
+</footer>
 </body>
 </html>

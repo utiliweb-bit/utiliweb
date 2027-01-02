@@ -21,6 +21,18 @@ if tools_dir.exists():
         if item.is_dir() and item.name != "sequencia":  # duplicado de /jogos/sequencia/
             urls.append((f"/tools/{item.name}/", "weekly", "0.9"))
 
+# Índices de seção
+for section in ["tools", "jogos", "guias"]:
+    if (ROOT / section / "index.html").exists():
+        urls.append((f"/{section}/", "weekly", "0.8"))
+
+# Guias
+guias_dir = ROOT / "guias"
+if guias_dir.exists():
+    for item in sorted(guias_dir.iterdir()):
+        if item.is_dir():
+            urls.append((f"/guias/{item.name}/", "monthly", "0.8"))
+
 # Jogos
 games_dir = ROOT / "jogos"
 if games_dir.exists():

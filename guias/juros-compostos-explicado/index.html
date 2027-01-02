@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Juros compostos explicado com exemplo passo a passo | UtiliWeb</title>
+<meta name="description" content="Entenda juros compostos: fórmula, diferença para juros simples, exemplo numérico mês a mês, efeito de aportes e do tempo, sem promessas de ganho.">
+<link rel="canonical" href="https://utiliweb.vercel.app/guias/juros-compostos-explicado/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="UtiliWeb">
+<meta property="og:title" content="Juros compostos explicado com exemplo passo a passo | UtiliWeb">
+<meta property="og:description" content="Entenda juros compostos: fórmula, diferença para juros simples, exemplo numérico mês a mês, efeito de aportes e do tempo, sem promessas de ganho.">
+<meta property="og:url" content="https://utiliweb.vercel.app/guias/juros-compostos-explicado/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Juros compostos explicado com exemplo passo a passo | UtiliWeb">
+<meta name="twitter:description" content="Entenda juros compostos: fórmula, diferença para juros simples, exemplo numérico mês a mês, efeito de aportes e do tempo, sem promessas de ganho.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="UtiliWeb">
+<style>
+body{margin:0;padding:24px 16px;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:#f8fafc}
+.uw-seo h1{font-size:28px;line-height:1.25;margin:0 0 12px;color:#0f172a}
+.uw-seo hr{border:none;border-top:1px solid #e2e8f0;margin:24px 0 12px}
+.uw-seo{width:100%;max-width:980px;margin:28px auto 8px;background:#ffffff;color:#1e293b;border-radius:20px;padding:28px 26px;line-height:1.65;font-size:15.5px;box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left;box-sizing:border-box}
+.uw-seo h2{font-size:22px;line-height:1.3;margin:24px 0 12px;color:#0f172a}
+.uw-seo h3{font-size:17px;margin:20px 0 6px;color:#0f172a}
+.uw-seo p{margin:0 0 12px}
+.uw-seo ul,.uw-seo ol{margin:0 0 12px 20px}
+.uw-seo li{margin-bottom:6px}
+.uw-seo a{color:#2563eb}
+</style>
+</head>
+<body>
+<section class="uw-seo">
+
+<p><a href="/guias/">← Voltar aos Guias</a> · <a href="/">UtiliWeb</a></p>
+<h1>Juros compostos explicado: fórmula, exemplo e aportes</h1>
+<p>Juros compostos são juros calculados sobre o valor inicial mais os juros já acumulados. É o famoso “juros sobre juros”. Esse mecanismo aparece dos dois lados da vida financeira: ajuda quem mantém dinheiro aplicado por muito tempo e pesa contra quem deixa uma dívida crescer sem pagar. Entender a matemática não exige fórmula decorada; exige ver o que acontece período após período.</p>
+<h2>Juros simples versus compostos</h2>
+<p>Nos juros simples, o rendimento de cada período é sempre calculado sobre o capital inicial. Com R$ 1.000 a 10% ao ano em juros simples, você ganha R$ 100 por ano, todo ano. Nos compostos, o segundo ano rende 10% sobre R$ 1.100, ou seja, R$ 110; o terceiro, 10% sobre R$ 1.210, ou R$ 121. A diferença começa pequena e cresce com o tempo, porque a base de cálculo aumenta.</p>
+<h2>A fórmula</h2>
+<p>O montante final é <strong>M = C × (1 + i)<sup>t</sup></strong>, em que C é o capital inicial, i é a taxa por período em forma decimal (10% = 0,10) e t é o número de períodos. A taxa e o tempo precisam estar na mesma unidade: taxa mensal com meses, taxa anual com anos. Misturar taxa anual com prazo em meses sem converter é um dos erros mais comuns em simulações.</p>
+<h2>Exemplo numérico passo a passo</h2>
+<p>Suponha R$ 1.000 aplicados a 1% ao mês, sem aportes e sem impostos ou taxas, apenas para enxergar o mecanismo. No mês 1: R$ 1.000 × 1,01 = R$ 1.010. Mês 2: R$ 1.010 × 1,01 = R$ 1.020,10. Mês 3: R$ 1.030,30. Seguindo assim, no mês 12 o valor é R$ 1.000 × 1,01<sup>12</sup> ≈ <strong>R$ 1.126,83</strong>. Em juros simples a 1% ao mês, seriam R$ 1.120. A diferença em um ano é de apenas R$ 6,83 — é no prazo longo que ela aparece: em 10 anos (120 meses), os compostos levam a cerca de R$ 3.300,39, contra R$ 2.200 nos simples à mesma taxa mensal hipotética.</p>
+<h2>O efeito dos aportes mensais</h2>
+<p>Para a maioria das famílias, o aporte regular importa mais que caçar a maior taxa. Imagine guardar R$ 300 por mês a uma taxa hipotética de 0,5% ao mês por 10 anos. Os aportes somam R$ 36.000. Com juros compostos mensais sobre o saldo crescente, o montante final fica em torno de R$ 49.200, antes de impostos e taxas. Ou seja, cerca de R$ 13.200 viriam dos juros acumulados nesse cenário ilustrativo. Se começar cinco anos depois, mantendo o mesmo aporte e taxa, o resultado cai bastante, porque há menos tempo para os juros renderem sobre juros. Tempo é um ingrediente que não se compra depois.</p>
+<p>Teste seus próprios cenários na <a href="/tools/juros-compostos/">calculadora de juros compostos do UtiliWeb</a>, variando valor inicial, aporte, taxa e prazo. Compare sempre cenários com a mesma taxa e o mesmo prazo para não tirar conclusão errada.</p>
+<h2>O que a simulação não mostra</h2>
+<ul><li><strong>Impostos e taxas</strong> reduzem o rendimento líquido.</li><li><strong>Inflação</strong> corrói o poder de compra: render 5% com inflação de 5% mantém, não aumenta, o valor real.</li><li><strong>Risco:</strong> taxa maior geralmente vem com risco maior ou menor liquidez; rendimento passado não garante rendimento futuro.</li><li><strong>Disciplina:</strong> interromper aportes ou resgatar no meio muda o resultado.</li><li><strong>Dívidas:</strong> juros compostos contra você, como rotativo e atrasos, crescem na mesma lógica e costumam ser mais caros que qualquer aplicação segura.</li></ul>
+<h2>Como usar isso na prática</h2>
+<ol><li>Quite ou renegocie dívidas caras antes de pensar em aplicar.</li><li>Monte reserva de emergência em opção segura e de fácil resgate.</li><li>Defina um aporte que caiba no orçamento todo mês, mesmo pequeno.</li><li>Reavalie taxa líquida, impostos e prazo, sem perseguir promessas.</li></ol>
+<p>Para encaixar o aporte no mês, veja <a href="/guias/orcamento-mensal-familia/">orçamento mensal da família</a> e a <a href="/tools/orcamento-mensal/">ferramenta de orçamento mensal</a>.</p>
+<h2>Perguntas frequentes</h2>
+<h3>1% ao mês é 12% ao ano?</h3><p>Em juros compostos, não: 1,01<sup>12</sup> − 1 ≈ 12,68% ao ano. A capitalização mensal adiciona esse extra.</p>
+<h3>Vale mais aportar muito ou começar cedo?</h3><p>Os dois ajudam, mas começar cedo dá mais tempo aos juros. Um aporte sustentável por anos costuma vencer um esforço curto e insustentável.</p>
+<h3>A calculadora prevê quanto vou ganhar?</h3><p>Não. Ela projeta um cenário com taxa constante; o resultado real depende do produto, impostos, taxas e inflação.</p>
+<hr><p><em>Aviso: os exemplos são hipotéticos e educativos, sem promessa de ganho. Taxas, impostos e regras de produtos financeiros mudam. Confira condições oficiais da instituição e, se necessário, orientação profissional antes de investir.</em></p>
+<p><a href="/guias/">← Todos os guias</a> · <a href="/">Página inicial do UtiliWeb</a></p>
+
+</section>
+<footer style="max-width:980px;margin:24px auto 12px;padding:18px 16px;text-align:center;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:14px;color:#475569;border-top:1px solid #e2e8f0">
+<nav aria-label="Navegação do UtiliWeb">
+<a href="/" style="color:#2563eb;margin:0 10px">Início</a>
+<a href="/tools/" style="color:#2563eb;margin:0 10px">Ferramentas</a>
+<a href="/jogos/" style="color:#2563eb;margin:0 10px">Jogos</a>
+<a href="/guias/" style="color:#2563eb;margin:0 10px">Guias</a>
+<a href="/about/" style="color:#2563eb;margin:0 10px">Sobre</a>
+<a href="/contact/" style="color:#2563eb;margin:0 10px">Contato</a>
+<a href="/privacy/" style="color:#2563eb;margin:0 10px">Privacidade</a>
+</nav>
+<p style="margin:10px 0 0">UtiliWeb — ferramentas gratuitas para o dia a dia, sem cadastro.</p>
+</footer>
+</body>
+</html>
